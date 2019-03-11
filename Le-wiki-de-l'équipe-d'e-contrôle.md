@@ -23,10 +23,13 @@ Quelques conseils pour bien démarrer :
 
 # Quels sont nos rituels ?
 - Le Standup quotidien:
-  - tous les jours à 10h et pas plus de 15 min (Bonus: Le lundi Christophe s'associe);
+  - Tous les jours à 10h et pas plus de 15 min
+      - Arthur est présent le lundi, mardi et mercredi
+      - Christophe est présent le lundi)
   - Chacun explique ce qu'il a fait hier et ce qu'il fera aujourd'hui;
   - C'est aussi l'occasion de demander de l'aide;
-  - On en profite pour MAJ le Trello.
+  - On en profite pour mettre à jour le Trello;
+  - Les discussions plus avancées sur un sujet particulier se font après ou un créneau est pris plus tard pour ceux qui sont intéressés.
 - Les sprints durent deux semaines et Christophe de la DSI y est associé:
    - [La rétrospective](https://trello.com/b/Gj8hccEz/retrospective-cc) en fin de sprint (mardi le plus souvent)
    - [La réunion de lancement](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) du sprint (mercredi le plus souvent)
