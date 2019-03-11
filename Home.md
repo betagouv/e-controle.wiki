@@ -43,9 +43,9 @@ Quelques conseils pour bien démarrer :
 - Fiche de recrutement de dev
 
 # Comment on développe ?
-- Circuit de mise en production
-- Tests de criticité
-- 
+- Le développement (faire page)
+- La mise en production (faire page)
+- La Hotline (faire page)
 
 # Quelle est notre documentation UX ? (en mouvement perpétuel)
 - [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
