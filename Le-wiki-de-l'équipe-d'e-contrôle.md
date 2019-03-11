@@ -18,7 +18,7 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 # Quelle est notre méthode de travail ?
 Quelques conseils pour bien démarrer :
   - Les [grands principes](https://beta.gouv.fr/incubateurs/)
-  - Suit [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
+  - Suis [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
   - Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
 
 # Quels sont nos rituels ?
