@@ -9,16 +9,27 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 
 Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès à aux services de l'incubateur ! (:speech_balloon:`#incubateur-help` )
 
-# Fonctionnement de l’incubateur
+# Fonctionnement de l’équipe
 - Principaux canaux de conversations :
   - Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
   - Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
     - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
     - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
 
+- [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
+
+- Les rituels de l'équipe :
+   - Le Standup quotidien
+   - La rétrospective du sprint
+   - La réunion de lancement du sprint
+
+- [Suivi des tâches](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes les à Léry.
+
+
 - [[Bureaux|Locaux]]
   - Ségur ([:speech_balloon:`#bureaux-segur`](https://startups-detat.slack.com/messages/bureaux-segur/))
 - Coaching ([:speech_balloon:`#incubateur-coaching`](https://startups-detat.slack.com/messages/incubateur-coaching))
+
 - Commercial ([:speech_balloon:`#incubateur-commercial`](https://startups-detat.slack.com/messages/incubateur-commercial))
   - [[Suivi commercial]]
 - Communication ([:speech_balloon:`#incubateur-com`](https://startups-detat.slack.com/messages/incubateur-com))
