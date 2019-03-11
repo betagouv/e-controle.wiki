@@ -6,11 +6,10 @@ Ce wiki documente ce que l'équipe e-contrôle a appris.
 Il s'agit d'un recueil de la documentation et des processus, en perpétuelle évolution au gré des apprentissages et des mouvements de personnes au sein de l'équipe.
 
 # Tu viens de nous rejoindre ?
-
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès à aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
-# Comment on communique entre nous ?
+# Comment communique-t-on entre nous ?
 - Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
 - Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
    - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
@@ -18,15 +17,15 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 
 # Quelle est notre méthode de travail ?
 Quelques conseils pour bien démarrer :
-- Les [grands principes](https://beta.gouv.fr/incubateurs/)
-- Suit [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
-- Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
-- Inscrit toi à la prochaine formation Alpha
+  - Les [grands principes](https://beta.gouv.fr/incubateurs/)
+  - Suit [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
+  - Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
+  - Inscrit toi à la prochaine formation Alpha
 
 # Quels sont nos rituels ?
 - Le Standup quotidien (Faire page)
 - Les sprints durent deux semaines:
-   - La rétrospective du sprint (Faire page)
+   - [La rétrospective du sprint](https://trello.com/b/Gj8hccEz/retrospective-cc)
    - La réunion de lancement du sprint (Faire page)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
@@ -43,4 +42,11 @@ Quelques conseils pour bien démarrer :
    - Avenant n°1
 - Fiche de recrutement de dev
 
-# 
+# Comment on développe ?
+- Circuit de mise en production
+- Tests de criticité
+- 
+
+# Notre documentation UX (en mouvement perpétuel)
+- [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
+- [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit#slide=id.g493d8d19ee_0_0)
