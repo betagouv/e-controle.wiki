@@ -25,8 +25,9 @@ Quelques conseils pour bien démarrer :
 
 # Quels sont nos rituels ?
 - Le Standup quotidien (Faire page)
-- La rétrospective du sprint (Faire page)
-- La réunion de lancement du sprint (Faire page)
+- Les sprints durent deux semaines:
+ - La rétrospective du sprint (Faire page)
+ - La réunion de lancement du sprint (Faire page)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
 
