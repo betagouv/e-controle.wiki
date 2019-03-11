@@ -40,8 +40,8 @@ Quelques conseils pour bien démarrer :
 - [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
 - Chaque lundi matin, on publie nos stats sur  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat):
    - Nb de : contrôles ouverts, de questionnaires, de questions, de documents déposés et d'utilisateurs
-   - Citations d'utilisateurs si il y en a eu;
-   - Fonctionnalités mises en prod si il y en a eu;
+   - Citations d'utilisateurs s'il y en a eu;
+   - Fonctionnalités mises en prod s'il y en a eu;
 - Articles de blog :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
@@ -49,7 +49,7 @@ Quelques conseils pour bien démarrer :
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - Documents officiels :
    - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
-   - Avenant n°1
+   - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
 
 # Comment on développe ?
