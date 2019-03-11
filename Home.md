@@ -47,6 +47,6 @@ Quelques conseils pour bien démarrer :
 - Tests de criticité
 - 
 
-# Notre documentation UX (en mouvement perpétuel)
+# Quelle est notre documentation UX ? (en mouvement perpétuel)
 - [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
 - [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit#slide=id.g493d8d19ee_0_0)
