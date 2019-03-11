@@ -7,18 +7,19 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 
 # Tu viens de nous rejoindre ?
 
-Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès à aux services de l'incubateur !
+- Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès à aux services de l'incubateur !
+- Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
-# Fonctionnement de l’équipe
-- Principaux canaux de conversations :
-  - Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
-  - Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
-    - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-    - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
-- Les rituels de l'équipe :
-   - Le Standup quotidien (Faire page)
-   - La rétrospective du sprint (Faire page)
-   - La réunion de lancement du sprint (Faire page)
+# Comment on communique entre nous ?
+- Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
+- Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
+   - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
+   - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
+
+# Quels sont nos rituels et notre méthode de travail ?
+- Le Standup quotidien (Faire page)
+- La rétrospective du sprint (Faire page)
+- La réunion de lancement du sprint (Faire page)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
 
