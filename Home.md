@@ -20,13 +20,16 @@ Quelques conseils pour bien démarrer :
   - Les [grands principes](https://beta.gouv.fr/incubateurs/)
   - Suit [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
   - Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
-  - Inscrit toi à la prochaine formation Alpha
 
 # Quels sont nos rituels ?
-- Le Standup quotidien (Faire page)
+- Le Standup quotidien:
+  - tous les jours à 10h et pas plus de 15 min;
+  - Chacun explique ce qu'il a fait hier et ce qu'il fera aujourd'hui;
+  - C'est aussi l'occasion de demander de l'aide;
+  - On en profite pour MAJ le Trello.
 - Les sprints durent deux semaines:
    - [La rétrospective du sprint](https://trello.com/b/Gj8hccEz/retrospective-cc)
-   - La réunion de lancement du sprint (Faire page)
+   - [La réunion de lancement du sprint](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) 
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
 
