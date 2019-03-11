@@ -9,19 +9,19 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
-# Comment communique-t-on entre nous ?
+## Comment communique-t-on entre nous ?
 - Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
 - Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
    - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
    - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
 
-# Quelle est notre méthode de travail ?
+## Quelle est notre méthode de travail ?
 Quelques conseils pour bien démarrer :
   - Les [grands principes](https://beta.gouv.fr/incubateurs/)
   - Suis [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
   - Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
 
-# Quels sont nos rituels ?
+## Quels sont nos rituels ?
 - Le Standup quotidien:
   - Tous les jours à 10h et pas plus de 15 min
       - Arthur est présent le lundi, mardi et mercredi
@@ -36,7 +36,7 @@ Quelques conseils pour bien démarrer :
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
 
-# Comment communiquer sur le produit ?
+## Comment communiquer sur le produit ?
 - [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
 - Chaque lundi matin, on publie nos stats sur  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat):
    - Nb de : contrôles ouverts, de questionnaires, de questions, de documents déposés et d'utilisateurs
@@ -45,7 +45,7 @@ Quelques conseils pour bien démarrer :
 - Articles de blog :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
-# Comment on gère administrativement parlant ?
+## Comment on gère administrativement parlant ?
 - Supports de présentation :
   - 26/10/2018 [Validation Phase d'investigation](https://docs.google.com/presentation/d/1DBs43AXYwVEXynDqB_ojSDcgbrGQ1Qym3vpwzZQw0Os/edit#slide=id.g4417c0b23d_2_502)
   - 29/11/2018 [Présentation au Comité SI de la Cour](https://docs.google.com/presentation/d/1JUo60myG1mKAvBOCAbvZtncpNibAZJS4_09fgIVwFIA/edit#slide=id.p)
@@ -56,12 +56,12 @@ Quelques conseils pour bien démarrer :
    - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
 
-# Comment on développe ?
+## Comment on développe ?
 - Le développement (faire page)
 - La mise en production (faire page)
 - La Hotline (faire page)
 
-# Quelle est notre documentation UX ? (en mouvement perpétuel)
+## Quelle est notre documentation UX ? (en mouvement perpétuel)
 - [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
 - [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit#slide=id.g493d8d19ee_0_0)
 - [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit#slide=id.g4cb81d2d92_0_0)
