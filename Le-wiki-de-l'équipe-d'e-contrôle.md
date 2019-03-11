@@ -23,13 +23,13 @@ Quelques conseils pour bien démarrer :
 
 # Quels sont nos rituels ?
 - Le Standup quotidien:
-  - tous les jours à 10h et pas plus de 15 min;
+  - tous les jours à 10h et pas plus de 15 min (Bonus: Le lundi Christophe s'associe);
   - Chacun explique ce qu'il a fait hier et ce qu'il fera aujourd'hui;
   - C'est aussi l'occasion de demander de l'aide;
   - On en profite pour MAJ le Trello.
-- Les sprints durent deux semaines:
-   - [La rétrospective du sprint](https://trello.com/b/Gj8hccEz/retrospective-cc)
-   - [La réunion de lancement du sprint](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) 
+- Les sprints durent deux semaines et Christophe de la DSI y est associé:
+   - [La rétrospective](https://trello.com/b/Gj8hccEz/retrospective-cc) en fin de sprint (mardi le plus souvent)
+   - [La réunion de lancement](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) du sprint (mercredi le plus souvent)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 - Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
 
@@ -41,9 +41,9 @@ Quelques conseils pour bien démarrer :
 # Comment on gère administrativement parlant ?
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - Documents officiels :
-   - Convention initiale
+   - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
    - Avenant n°1
-- Fiche de recrutement de dev
+- [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
 
 # Comment on développe ?
 - Le développement (faire page)
