@@ -15,12 +15,20 @@ Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pou
   - Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
     - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
     - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
-
-- [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
-
 - Les rituels de l'équipe :
-   - Le Standup quotidien
-   - La rétrospective du sprint
-   - La réunion de lancement du sprint
+   - Le Standup quotidien (Faire page)
+   - La rétrospective du sprint (Faire page)
+   - La réunion de lancement du sprint (Faire page)
+- [Suivi des tâches](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
 
-- [Suivi des tâches](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes les à Léry.
+# Communication
+- [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
+- Articles de blog :
+   - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
+
+# Gestion administrative
+- [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
+- Documents officiels :
+   - Convention initiale
+   - Avenant n°1
+- Fiche de recrutement de dev
