@@ -58,7 +58,7 @@ Quelques conseils pour bien démarrer :
 
 ## Comment on développe ?
 - Le développement (faire page)
-- La mise en production (faire page)
+- [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - La Hotline (faire page)
 
 ## Quelle est notre documentation UX ? (en mouvement perpétuel)
