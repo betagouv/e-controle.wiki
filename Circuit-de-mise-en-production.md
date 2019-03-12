@@ -1,5 +1,5 @@
 ## En [DEV](https://e-controle-dev-beta.ccomptes.fr/)
-1. Note de révision  - Faire lien V.0.x - DEV
+1. Note de MAJ de la version - Faire lien [V.0.x](https://github.com/betagouv/e-controle/blob/develop/docs/releases/0.6.md) - DEV
 2. Check-list : fonctionnalités nouvelles ou améliorées - LERY
 3. On demande la mise en PPROD à Christophe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
 
