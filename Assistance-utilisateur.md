@@ -1,12 +1,19 @@
-Les utilisateurs peuvent contacter l'équipe via :
+## Comment les utilisateurs peuvent nous contacter pour une assistance ?
+
   - répondre directement à l'email de connexion : e-controle-beta@ccomptes.fr (bientôt remplacé par e-controle@beta.gouv.fr)
   - cliquer sur aide sur la page de connexion : e-controle-beta@ccomptes.fr (bientôt remplacé par e-controle@beta.gouv.fr)
   - cliquer sur aide sur le bandeau : e-controle-beta@ccomptes.fr
 
 Toutes ces emails convergent vers la liste de diffusion : e-controle@beta.gouv.fr
 
-Tous les membres de l'équipe sont membres de cet liste de diffusion et donc destinataire.
-Léry est le premier a prendre en charge les demandes. En cas d'absence, un membre de l'équipe prend la relève.
+Tous les membres de l'équipe sont membres de cette liste de diffusion et sont donc destinataires des demandes d'aides des utilisateurs.
+
+## Comment on traite ces demandes ?
+
+Léry est le premier a prendre en charge les demandes. 
+En cas d'absence, un membre de l'équipe prend la relève.
+
+## Comment on ajoute un membre à la liste de diffusion ?
 
 Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/):
   - "l'email de la personne à ajouter" join list "email de la liste de diffusion" 
