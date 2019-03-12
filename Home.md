@@ -57,7 +57,10 @@ Quelques conseils pour bien démarrer :
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
 
 ## Comment on développe ?
-- Le développement (faire page)
+- [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
+- Comment créer un questionnaire ?
+- Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?
+- Comment paramétrer SAMBA pour que les utilisateurs puissent voir les pièces déposées dans leur explorateur ?
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 
