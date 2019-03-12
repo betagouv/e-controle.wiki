@@ -15,5 +15,6 @@ En cas d'absence, un membre de l'équipe prend la relève.
 
 ## Comment on ajoute un membre à la liste de diffusion ?
 
-Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/):
-  - "l'email de la personne à ajouter" join list "email de la liste de diffusion" 
+Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-secretariat`](https://startups-detat.slack.com/messages/incubateur-secretariat):
+  - /emails join "e-controle@beta.gouv.fr" "email de la personne à ajouter"
+  - Exemple : /emails join e-controle@beta.gouv.fr lery.jicquel@beta.gouv.fr
