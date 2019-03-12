@@ -1,13 +1,17 @@
-1. Note de révision  - Faire lien V.0.x - DEV + LERY
-2. Tester en DEV
-   - check-list : fonctionnalités nouvelles ou améliorées - LERY
-3. Demander la PPROD - LERY
-4. Vérifier les fonctionnalités en mise en PPROD
-   - check-list : fonctionnalités critiques + les nouvelles - LERY
-5. Demander à Christophe la PROD - LERY
-6. Christophe nous indique la date et créneau
-7. On est présent le Jour J à l’heure H - LERY + DEV
-   - check-list : fonctionnalités critiques + les nouvelles - LERY
-8. Informer les utilisateurs?
-9. Informer sur e-contrôle PROD - LERY - renvoyer le lien dernière release
+## En [DEV](https://e-controle-dev-beta.ccomptes.fr/)
+1. Note de révision  - Faire lien V.0.x - DEV
+2. Check-list : fonctionnalités nouvelles ou améliorées - LERY
+3. On demande la mise en PPROD à Christophe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
+
+## En [PPROD](https://e-controle-pprod-beta.ccomptes.fr/)
+1. Christophe nous indique que c'est en PPROD
+2. Check-list : fonctionnalités critiques + les nouvelles - LERY
+3. Si tout est ok, on demande à Christophe la PROD - LERY sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
+
+## En [PROD](https://e-controle-beta.ccomptes.fr/)
+1. Christophe nous indique la date et créneau sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
+2. Check-list : fonctionnalités critiques + les nouvelles - LERY
+3. Si tout est ok, on informe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
+4. Informer les utilisateurs- Pour l'instant par email mais demain via pop-up ?
+
 
