@@ -1,5 +1,3 @@
-# Documentation circuit de mise en prod :
-
 1. Note de révision  - Faire lien V.0.x - DEV + LERY
 2. Tester en DEV
   - check-list : fonctionnalités nouvelles ou améliorées - LERY
