@@ -8,11 +8,11 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 ## Tu viens de nous rejoindre ?
 - Nous devons:
   - Te fournir un PC de la Cour pour te permettre d’accéder au serveur. Ce Pc devra te permettre de : ... 
-  - T'ouvrir les droits de partages sur le dossier partagé de la Startup d'Etat
   - Te créer un compte ou partager les accès à ces différents environnements :
     - Admin Django
     - Debug
     - Trello
+    - Drive GG
     - Mattermost Jf
     - Github
     - Logiciels de la Cour ???
