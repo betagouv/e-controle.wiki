@@ -14,10 +14,10 @@ A ce jour paramétrer pour un envoie à 8h30 le lendemain, uniquement pour les c
 10. Enregistrer
 11. Enregistrer
 12. Supprimer les periodic task inutiles sauf “celery.backend…” 
- -cocher
- -Action : supprimer
- -Envoyer
- -Oui j’en suis sûre
+  - cocher
+  - Action : supprimer
+  - Envoyer
+  - Oui j’en suis sûre
 13. Accueil
 14. Profil utilisateurs
 15. Choisir un contrôleur
