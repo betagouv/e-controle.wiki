@@ -46,10 +46,7 @@ Quelques conseils pour bien démarrer :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
 ## Comment on gère administrativement parlant ?
-- Supports de présentation :
-  - 26/10/2018 [Validation Phase d'investigation](https://docs.google.com/presentation/d/1DBs43AXYwVEXynDqB_ojSDcgbrGQ1Qym3vpwzZQw0Os/edit#slide=id.g4417c0b23d_2_502)
-  - 29/11/2018 [Présentation au Comité SI de la Cour](https://docs.google.com/presentation/d/1JUo60myG1mKAvBOCAbvZtncpNibAZJS4_09fgIVwFIA/edit#slide=id.p)
-  - 06/02/2019 [Validation poursuite de la phase d'investigation](https://docs.google.com/presentation/d/1-vMSCRJ5bLLdbnu4Szc2y5HYjN9qZ3uDWXqibxv0ReM/edit#slide=id.p)
+- [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - Documents officiels :
    - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
