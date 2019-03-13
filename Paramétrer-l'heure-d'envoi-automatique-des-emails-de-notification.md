@@ -1,4 +1,5 @@
-Dans l'admin Django
+Dans l'admin Django;
+A ce jour paramétrer pour un envoie à 8h30 le lendemain, uniquement pour les contrôleurs.
 
 ## Periodic task
 1. Aller dans l’admin django
