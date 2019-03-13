@@ -6,6 +6,17 @@ Ce wiki documente ce que l'équipe e-contrôle a appris.
 Il s'agit d'un recueil de la documentation et des processus, en perpétuelle évolution au gré des apprentissages et des mouvements de personnes au sein de l'équipe.
 
 ## Tu viens de nous rejoindre ?
+- Nous devons:
+  - Te fournir un PC de la Cour pour te permettre d’accéder au serveur. Ce Pc devra te permettre de : ... 
+  - T'ouvrir les droits de partages sur le dossier partagé de la Startup d'Etat
+  - Te créer un compte ou partager les accès à ces différents environnements :
+    - Admin Django
+    - Debug
+    - Trello
+    - Mattermost Jf
+    - Github
+    - Logiciels de la Cour ???
+    - Slack
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
