@@ -65,12 +65,23 @@ Quelques conseils pour bien démarrer :
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
 
 ## Comment on développe ?
+
 - [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
 - [Comment créer un questionnaire ?](https://github.com/betagouv/e-controle/wiki/Cr%C3%A9er-un-questionnaire)
 - [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
 - [Comment paramétrer SAMBA pour que les utilisateurs puissent voir les pièces déposées dans leur explorateur ?](https://github.com/betagouv/e-controle/wiki/Donner-acc%C3%A8s-SAMBA-aux-contr%C3%B4leurs)
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
+- Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
+
+## Quelle Stack technologique ?
+
+- On utilise Git Flow, pour en savoir plus:
+    - https://danielkummer.github.io/git-flow-cheatsheet/
+    - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+- La plateforme est basé sur Django
+    - En tant que front-end,c'est intéressant de regarder la doc sur les templates: https://docs.djangoproject.com/en/2.1/topics/templates/
+
 
 ## Quelle est notre documentation UX ? (en mouvement perpétuel)
 - [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
