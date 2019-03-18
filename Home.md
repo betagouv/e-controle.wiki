@@ -64,9 +64,9 @@ Quelques conseils pour bien démarrer :
 - [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS?usp=sharing)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - Documents officiels :
-   - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
-   - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
-- [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit)
+   - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
+   - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
+- [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit?usp=sharing)
 
 ## Comment on développe ?
 
@@ -89,6 +89,6 @@ Quelques conseils pour bien démarrer :
 
 ## Quelle est notre documentation UX ? (en mouvement perpétuel)
 - [User stories](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
-- [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit#slide=id.g493d8d19ee_0_0)
-- [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit#slide=id.g4cb81d2d92_0_0)
-- [Capture photo des OpenLabs](https://drive.google.com/drive/folders/1TP4FATcSkxLTaMwBhJD7x7o0UjWg8xVT)
+- [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit?usp=sharing)
+- [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit?usp=sharing)
+- [Capture photo des OpenLabs](https://drive.google.com/drive/folders/1TP4FATcSkxLTaMwBhJD7x7o0UjWg8xVT?usp=sharing)
