@@ -7,16 +7,19 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
 
 ## Tu viens de nous rejoindre ?
 - Nous devons:
-  - Te fournir un PC de la Cour pour te permettre d’accéder au serveur. Ce Pc devra te permettre de : ... 
+  - Te fournir un PC de la Cour pour te permettre d’accéder au serveur. Ce Pc devra te permettre de :
+     - te connecter aux sites internes de la Cour
+     - au wifi de la Cour
+     - accéder à l'environnement de développement pour la DEV, la PPROD et la PROD 
   - Te créer un compte ou partager les accès à ces différents environnements :
-    - Admin Django
-    - Debug
-    - Trello
-    - Drive GG
-    - Mattermost Jf
-    - Github
+    - Admin Django - @sylvain
+    - Debug - @Sylvain
+    - Trello - @Lery
+    - Drive GG - @Lery
+    - Mattermost Jf - @Lery
+    - Github - @Beta
     - Logiciels de la Cour ???
-    - Slack
+    - Slack - @beta
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
