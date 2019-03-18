@@ -61,7 +61,7 @@ Quelques conseils pour bien démarrer :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
 ## Comment on gère administrativement parlant ?
-- [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS)
+- [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS?usp=sharing)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - Documents officiels :
    - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU)
