@@ -1,8 +1,8 @@
 ## Comment les utilisateurs peuvent nous contacter pour une assistance ?
 
-  - répondre directement à l'email de connexion : e-controle-beta@ccomptes.fr (bientôt remplacé par e-controle@beta.gouv.fr)
-  - cliquer sur aide sur la page de connexion : e-controle-beta@ccomptes.fr (bientôt remplacé par e-controle@beta.gouv.fr)
-  - cliquer sur aide sur le bandeau : e-controle-beta@ccomptes.fr
+  - répondre directement à l'email de connexion : e-controle@beta.gouv.fr
+  - cliquer sur aide sur la page de connexion : e-controle@beta.gouv.fr
+  - cliquer sur aide sur le bandeau : e-controle@beta.gouv.fr
 
 Toutes ces emails convergent vers la liste de diffusion : e-controle@beta.gouv.fr
 
