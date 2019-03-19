@@ -18,4 +18,5 @@ En cas d'absence, un membre de l'équipe prend la relève.
 Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-secretariat`](https://startups-detat.slack.com/messages/incubateur-secretariat):
   - /emails join "e-controle@beta.gouv.fr" "email de la personne à ajouter"
   - Exemple : /emails join e-controle@beta.gouv.fr lery.jicquel@beta.gouv.fr
+
 La création est automatique.
