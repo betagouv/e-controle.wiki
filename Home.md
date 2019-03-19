@@ -92,3 +92,4 @@ Quelques conseils pour bien démarrer :
 - [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit?usp=sharing)
 - [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit?usp=sharing)
 - [Capture photo des OpenLabs](https://drive.google.com/drive/folders/1TP4FATcSkxLTaMwBhJD7x7o0UjWg8xVT?usp=sharing)
+- [Trame de questions pour recueillir l'expérience des utilisateurs](https://docs.google.com/document/d/1hhUwra80FCXZQeUxyfCckQHStTLgbcv3vO1kKIlivyA/edit?usp=sharing)
