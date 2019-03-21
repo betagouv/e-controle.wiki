@@ -3,8 +3,8 @@ Cette fonctionnalité permet aux contrôleurs d'avoir accès dans l'explorateur 
 # Remarques 
 Cette méthode est à réaliser à chaque nouveau contrôle.
 L'utilisateur devra à chaque première utilisation de la journée :
- - renseigner un ID : pnom
- - renseigner son MDP de connexion de sa session windows du matin
+  - renseigner un ID : pnom
+  - renseigner son MDP de connexion de sa session windows du matin
 
 # Prérequis
 Dans l'admin renseigner "Login sur l'active directory de la cour" par Pnom.
