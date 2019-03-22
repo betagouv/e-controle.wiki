@@ -25,11 +25,17 @@ https://e-controle-pprod-webdav.ccomptes.fr/CODE DE REFERENCE DU CONTROLE
 https://e-controle-webdav.ccomptes.fr/CODE DE REFERENCE DU CONTROLE
 
 exemple : https://e-controle-dev-webdav.ccomptes.fr/CCG_2018_CNE_LYAN
+
 7. Identifiant : Pnom
+
 8. MDP : le MDP de connexion du matin de l'utilisateur
+
 9. Mémoriser mes informations d'identification
+
 10. Renseigner le code de référence du contrôle : exemple = CCG_2018_CNE_LYAN
+
 11. Suivant
+
 12. Terminé
 
 # Sur le poste de l'utilisateur contrôleur
