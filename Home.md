@@ -14,7 +14,7 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
   - Te créer un compte ou partager les accès à ces différents environnements :
     - Heroku - @sylvain ou @arthur
     - Admin Django - @sylvain ou @arthur
-    - Debug - @sylvain ou @arthur
+    - Debugmail - @sylvain ou @arthur
     - Trello - @Lery
     - Drive GG - @Lery
     - Mattermost Jf - @Lery
@@ -86,6 +86,20 @@ Quelques conseils pour bien démarrer :
     - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 - La plateforme est basé sur Django
     - En tant que front-end,c'est intéressant de regarder la doc sur les templates: https://docs.djangoproject.com/en/2.1/topics/templates/
+
+## Comment on utilise Heroku ?
+
+On se sert de Heroku pour déployer nos PR - c'est pratique par exemple pour rapidement visualiser dans changement front-end.
+
+Quand on créer une PR sur github, un déploiement est déclenché sur heroku.
+
+Pour gérer les application heroku, il faut demander l'accès à l'un des dev - le pipeline s'appelle `demo-e-controle`.
+
+Chaque PR à sa propre URL. Le site principal est ici: https://demo-e-controle.herokuapp.com/
+
+Le site heroku est branché sur debugmail.io: quand on veut se logger à la plateforme e-controle, un email est envoyé dans debugmail.io avec le lien de connection.
+
+Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-controle par un des dev.
 
 
 ## Quelle est notre documentation UX ? (en mouvement perpétuel)
