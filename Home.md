@@ -73,7 +73,7 @@ Quelques conseils pour bien démarrer :
 - [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
 - [Comment créer un questionnaire ?](https://github.com/betagouv/e-controle/wiki/Cr%C3%A9er-un-questionnaire)
 - [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
-- [Comment paramétrer SAMBA pour que les utilisateurs puissent voir les pièces déposées dans leur explorateur ?](https://github.com/betagouv/e-controle/wiki/Donner-acc%C3%A8s-SAMBA-aux-contr%C3%B4leurs)
+- [OBSOLETE-Comment paramétrer SAMBA pour que les utilisateurs puissent voir les pièces déposées dans leur explorateur ?](https://github.com/betagouv/e-controle/wiki/Donner-acc%C3%A8s-SAMBA-aux-contr%C3%B4leurs)
 - [Comment connecter via webdav - tj en test](https://github.com/betagouv/e-controle/wiki/Connecter-via-webdav)
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
