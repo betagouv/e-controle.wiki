@@ -20,3 +20,5 @@ Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:
   - Exemple : /emails join e-controle@beta.gouv.fr lery.jicquel@beta.gouv.fr
 
 La création est automatique.
+
+## Si Problème SSL avec adobe : https://helpx.adobe.com/fr/acrobat/using/allow-or-block-links-internet.html
