@@ -79,13 +79,21 @@ Quelques conseils pour bien démarrer :
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 - Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
 
-## Quelle Stack technologique ?
-
+## À propos de Git
 - On utilise Git Flow, pour en savoir plus:
+    - https://nvie.com/posts/a-successful-git-branching-model/
     - https://danielkummer.github.io/git-flow-cheatsheet/
     - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+- Quand une branche est prête, on fait les revues de code dans une PR. Celui qui fait la PR est responsable de la faire tester et la merger sur `develop`.
+
+## À propos de Python / Django
+
+- On utilise la convention Pep8 et Flake8:
+    - https://www.python.org/dev/peps/pep-0008/
+    - http://flake8.pycqa.org/en/latest/
+
 - La plateforme est basé sur Django
-    - En tant que front-end,c'est intéressant de regarder la doc sur les templates: https://docs.djangoproject.com/en/2.1/topics/templates/
+    - En tant que front-end,c'est intéressant de regarder la doc sur les templates: https://docs.djangoproject.com/en/dev/topics/templates/
 
 ## Comment on utilise Heroku ?
 
