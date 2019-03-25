@@ -60,7 +60,7 @@ Quelques conseils pour bien démarrer :
 - Articles de blog :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
-## Comment on gère administrativement parlant ?
+## Comment on gère administrativement ?
 - [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS?usp=sharing)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - [Agenda des congés](https://calendar.google.com/calendar/r/month)
@@ -70,7 +70,6 @@ Quelques conseils pour bien démarrer :
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit?usp=sharing)
 
 ## Comment on développe ?
-
 - [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
 - [Comment créer un questionnaire ?](https://github.com/betagouv/e-controle/wiki/Cr%C3%A9er-un-questionnaire)
 - [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
@@ -88,7 +87,6 @@ Quelques conseils pour bien démarrer :
 - Quand une branche est prête, on fait les revues de code dans une PR. Celui qui fait la PR est responsable de la faire tester et la merger sur `develop`.
 
 ## À propos de Python / Django
-
 - On utilise la convention Pep8 et Flake8:
     - https://www.python.org/dev/peps/pep-0008/
     - http://flake8.pycqa.org/en/latest/
@@ -117,3 +115,6 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 - [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit?usp=sharing)
 - [Capture photo des OpenLabs](https://drive.google.com/drive/folders/1TP4FATcSkxLTaMwBhJD7x7o0UjWg8xVT?usp=sharing)
 - [Trame de questions pour recueillir l'expérience des utilisateurs](https://docs.google.com/document/d/1hhUwra80FCXZQeUxyfCckQHStTLgbcv3vO1kKIlivyA/edit?usp=sharing)
+
+## Indicateurs d'impact
+- A suivre et saisir [ici](https://docs.google.com/spreadsheets/d/1dN8gf_lnbRMrxYS8J1BGso32NKTAe5NwWMykS0Sv64Y/)
