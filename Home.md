@@ -63,6 +63,7 @@ Quelques conseils pour bien démarrer :
 ## Comment on gère administrativement parlant ?
 - [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS?usp=sharing)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
+- [Agenda des congés](https://calendar.google.com/calendar/r/month)
 - Documents officiels :
    - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
    - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
