@@ -15,4 +15,19 @@
 3. Si tout est ok, on informe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
 4. Informer les utilisateurs- Pour l'instant par email mais demain via pop-up ?
 
+### Exemple d'email :
+ 
+> Objet : Mise à jour - e-contrôle
+
+> Bonjour,
+
+> Nous effectuons une mise à jours sur e-contrôle afin d’améliorer la solution.
+> Vous pouvez rencontrer quelques difficultés pour vous connecter durant les prochaines heures.
+> Nous restons à votre disposition,
+
+> Cordialement, 
+
+
+## Environnement de production
+
 
