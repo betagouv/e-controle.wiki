@@ -15,7 +15,12 @@ En cas d'absence, un membre de l'équipe prend la relève.
 
 ## Comment on documente les résolutions des demandes
 
-1. On créée un issue sous GIT en essayant de renseigne : Qui demande / quel problème / quel navigateur / quelle version de windows / quelle solution alternative trouvée
+1. On créée un issue sous GIT en essayant de renseigne : 
+  - Qui demande ?
+  - Quel problème ?
+  - Quel navigateur ?
+  - Quelle version de windows ?
+  - Quelle solution alternative trouvée ?
 2. On ajoute une image/capture d'écran si possible 
 3. On l'affecte à un membre de l'équipe pour trouver la source du problème
 
