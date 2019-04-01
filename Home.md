@@ -70,9 +70,9 @@ Quelques conseils pour bien démarrer :
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit?usp=sharing)
 - Inviter quelqu'un à la Cour : [formulaire via l'intranet de la Cour](http://gus.ccomptes.fr/wfgen/)
 - inviter quelqu'un à Beta : envoyer un email à accueil-segur@segur.gouv.fr depuis [votre boite email beta.gouv.fr](https://mail.ovh.net/roundcube/?_task=mail&_mbox=INBOX) en indiquant : 
- - nom, prénom et fonction de la personne invitée 
- - salle de réunion (par défaut 5.115)
- - horaires où la personne sera présente à beta
+  - nom, prénom et fonction de la personne invitée 
+  - salle de réunion (par défaut 5.115)
+  - horaires où la personne sera présente à beta
 
 ## Comment on développe ?
 - [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
