@@ -13,6 +13,12 @@ Tous les membres de l'équipe sont membres de cette liste de diffusion et sont d
 Léry est le premier a prendre en charge les demandes. 
 En cas d'absence, un membre de l'équipe prend la relève.
 
+## Comment on documente les résolutions des demandes
+
+1. On créée un issue sous GIT en essayant de renseigne : Qui demande / quel problème / quel navigateur / quelle version de windows / quelle solution alternative trouvée
+2. On ajoute une image/capture d'écran si possible 
+3. On l'affecte à un membre de l'équipe pour trouver la source du problème
+
 ## Comment on ajoute un membre à la liste de diffusion ?
 
 Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-secretariat`](https://startups-detat.slack.com/messages/incubateur-secretariat):
