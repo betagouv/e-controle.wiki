@@ -54,9 +54,8 @@ Quelques conseils pour bien démarrer :
 ## Comment communiquer sur le produit ?
 - [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
 - Chaque lundi matin, on publie nos stats sur  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat):
-   - Nb de : contrôles ouverts, de questionnaires, de questions, de documents déposés et d'utilisateurs
-   - Citations d'utilisateurs s'il y en a eu;
-   - Fonctionnalités mises en prod s'il y en a eu;
+   - On les renseigne directement [ici](https://infogram.com/login#/edit/1348b940-2545-44ac-a860-818c27ce693a) et on peut les voir [ici](https://infogram.com/indicateurs-1h0n250kv01l4pe?live)
+   - ID et MDP sur keeweb
 - Articles de blog :
    - [Comment récolter les irritants d'un maximum d’utilisateurs en très peu de temps ?](https://blog.beta.gouv.fr/dinsic/2019/02/13/comment-recolter-les-irritants-dun-maximum-d-utilisateurs-en-tres-peu-de-temps/)
 
@@ -83,6 +82,7 @@ Quelques conseils pour bien démarrer :
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 - Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
+- Le [schéma d'architecture](https://github.com/betagouv/e-controle/wiki/Architecture)
 
 ## À propos de Git
 - On utilise Git Flow, pour en savoir plus:
