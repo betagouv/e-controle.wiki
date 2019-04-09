@@ -11,9 +11,9 @@
 
 ## En [PROD](https://e-controle-beta.ccomptes.fr/)
 1. Christophe nous indique la date et créneau sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-2. [Check-list](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) : fonctionnalités critiques + les nouvelles - LERY
-3. Si tout est ok, on informe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-4. Informer les utilisateurs- Pour l'instant par email mais demain via pop-up ?
+2. Informer les utilisateurs- Pour l'instant par email mais demain via pop-up ?
+
+Si fonctionnalités pour "contrôleurs" récupérer les emails dans l'admin "Profiles Utilisateurs" en filtrant par profile type. Inversement pour "contrôlés".
 
 ### Exemple d'email :
  
@@ -21,11 +21,16 @@
 
 > Bonjour,
 
-> Nous effectuons une mise à jours sur e-contrôle afin d’améliorer la solution.
+> Nous effectuons une mise à jours sur e-contrôle afin d’améliorer la solution : 
+> - Blabla nouveau
+> - Blibli en mieux
 > Vous pouvez rencontrer quelques difficultés pour vous connecter durant les prochaines heures.
 > Nous restons à votre disposition,
 
 > Cordialement, 
+
+3. [Check-list](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) : fonctionnalités critiques + les nouvelles - LERY
+4. Si tout est ok, on informe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
 
 
 ## Environnement de production
