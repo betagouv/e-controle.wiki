@@ -31,8 +31,3 @@ Si fonctionnalités pour "contrôleurs" récupérer les emails dans l'admin "Pro
 
 3. [Check-list](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) : fonctionnalités critiques + les nouvelles - LERY
 4. Si tout est ok, on informe sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-
-
-## Environnement de production
-![](https://user-images.githubusercontent.com/43180136/54922310-258f6d00-4f08-11e9-97f1-0859c01b0ed9.PNG)
-
