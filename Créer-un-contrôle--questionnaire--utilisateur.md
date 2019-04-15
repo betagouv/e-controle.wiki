@@ -43,11 +43,15 @@ Il servira pour le nommage du dossier dans webdav;
 ![image](https://user-images.githubusercontent.com/43180136/56132039-4ab45000-5f89-11e9-9467-0f6ca25d5783.png)
 ## 3.1 Accueil / Authentification et autorisation /Utilisateur
  - Nom d’utilisateur : email de l'utilisateur
- - Mot de passe: rien à remplir
+ - Mot de passe: en indiquer un au hasard mais ça n'a pas d'importance (ce n'est pas lié à une fonctionnalité)
  - Profile type : organisme contrôlé ou contrôleur
  - Contrôle : sélectionner
  - organisme : écrire le nom de l'organisme (exemple : Commune de Poissy ou Pôle emploi)
 ### Pour les équipes de contrôle UNIQUEMENT
  - Cocher "envoi rapport de fichiers"
  - Login sur l'activité directory de la Cour : renseigner pnom (première lettre du prénom suivi du nom)
+## 3.2 Suite
+ - Prénom
+ - Nom
+ - email
 ### 3.1.4 Enregistrer
