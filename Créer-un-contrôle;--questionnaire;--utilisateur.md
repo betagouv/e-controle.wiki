@@ -55,6 +55,7 @@ Il servira pour le nommage du dossier dans webdav;
 ### Pour les équipes de contrôle UNIQUEMENT
  - Cocher "envoi rapport de fichiers"
  - Login sur l'activité directory de la Cour : renseigner pnom (première lettre du prénom suivi du nom)
+C'est indispensable pour connecter le webdav - (voir procédure)[https://github.com/betagouv/e-controle/wiki/Connecter-via-webdav]
 ## 3.2 Suite
  - Prénom
  - Nom
