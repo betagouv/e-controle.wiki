@@ -1,13 +1,15 @@
 # 1. Créer un contrôle
 ## 1.1. Connection à Django administration
 ## 1.2. Accueil/Control/Controles - Ajouter
-  
+![image](https://user-images.githubusercontent.com/43180136/56131744-9adee280-5f88-11e9-80f0-d41d8a19501f.png)
 ### 1.2.1. Remplir “Title” selon les cas : Jugement des comptes/Contrôle des comptes et de la gestion/ Contrôle budgétaire - Organismes - Chambre/CRC - Année d’ouverture
 ### 1.2.2. Code de référence : JUG/CCG/CB_ANNEE_TYPE D’ORGANISME_NOM ORGA
 Il servira pour le nommage du dossier dans webdav;
+![image](https://user-images.githubusercontent.com/43180136/56131774-b2b66680-5f88-11e9-8694-6a120bf1ebc9.png)
 
 # 2. Créer un questionnaire 
 ## 2.1 QUESTIONNAIRES :
+![image](https://user-images.githubusercontent.com/43180136/56131820-d5e11600-5f88-11e9-91a5-7631a2345f16.png)
 ### 2.1.1 Ajouter un questionnaire
  - Titre : “Questionnaire n°x - Jugement des comptes - Commune de XX
  - Description : Rappeler les principales infos: Type de contrôle, organisme contrôlé, exercices concernées, Chambre ou CRC ou ne rien mettre
@@ -18,15 +20,16 @@ Il servira pour le nommage du dossier dans webdav;
 ### 2.1.2 Enregistrer
 
 ## 2.2. Créer un thème (Accueil/Control/Thèmes) et ses questions :
-
+![image](https://user-images.githubusercontent.com/43180136/56131910-04f78780-5f89-11e9-9f77-230a61d4714c.png)
 ### 2.2.1. Ajouter thème
  - Titre : indiquer le titre du thème
  - Questionnaire : rattacher au bon questionnaire
  - Description : Rédiger les questions les une après les autres
  - Enregistrer
+![image](https://user-images.githubusercontent.com/43180136/56131862-ef825d80-5f88-11e9-909e-36e2382f8b7d.png)
 
 ## 2.3 Ajouter une annexe (Accueil/ Control/Questions) :
-
+![image](https://user-images.githubusercontent.com/43180136/56131957-235d8300-5f89-11e9-8709-d1c8cc808d5c.png)
 ### 2.3.1 Ajouter annexe à une question
  - Filtrer par questionnaire
  - Filtrer par thème
@@ -34,8 +37,10 @@ Il servira pour le nommage du dossier dans webdav;
  - Sélectionner la question
  - Ajouter annexe à la question
  - Enregistrer
+![image](https://user-images.githubusercontent.com/43180136/56132000-38d2ad00-5f89-11e9-9a96-58e67e7497e0.png)
 
 # 3. Ajouter un utilisateur
+![image](https://user-images.githubusercontent.com/43180136/56132039-4ab45000-5f89-11e9-9467-0f6ca25d5783.png)
 ## 3.1 Accueil / Authentification et autorisation /Utilisateur
  - Nom d’utilisateur : email de l'utilisateur
  - Mot de passe: rien à remplir
