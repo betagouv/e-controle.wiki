@@ -1,3 +1,8 @@
+**# Pourquoi lire cette fiche ?**
+- si une équipe de contrôle vous demande l'ouverture d'un contrôle 
+- si une équipe de contrôle vous demande la création d'un questionnaire (premier ou suivants)
+- si une équipe de contrôle vous demande la création de comptes contrôlés ou contrôleurs.
+
 # 1. Créer un contrôle
 ## 1.1. Connection à Django administration
 ## 1.2. Accueil/Control/Controles - Ajouter
