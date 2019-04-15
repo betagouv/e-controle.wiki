@@ -12,7 +12,7 @@ L'utilisateur devra à chaque première utilisation de la journée :
 Dans l'admin renseigner "Login sur l'active directory de la cour" par Pnom.
 Il s'agit de l'AD de la Cour.
 
-# Sur le poste de l'utilisateur contrôleur
+# Paramétrer webdav sur le poste de l'utilisateur contrôleur grâce à Skype
 1. "Ordinateur" ou "Ce PC"
 2. Clique droit
 3. Ajouter un emplacement réseau
@@ -27,7 +27,7 @@ exemple : https://e-controle-webdav.ccomptes.fr/CCG_2018_CNE_LYAN
 11. Suivant
 12. Terminé
 
-# Sur le poste de l'utilisateur contrôleur
+# Mettre le raccourci sur le poste de l'utilisateur contrôleur grâce à Skype
 1. "Ordinateur" ou "Ce PC"
 2. Cliquer sur le nom du lien
 3. Glisser le dossier du contrôle dans les favoris ou créer un dossier raccourci sur le bureau
