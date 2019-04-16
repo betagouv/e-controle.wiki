@@ -5,7 +5,7 @@
 
 # 1. Créer un contrôle
 
-Pré-requis: l'équipe de contrôle vous indique le nom de la procédure et de l'organisme contrôlé.
+**Pré-requis: l'équipe de contrôle vous indique le nom de la procédure et de l'organisme contrôlé.**
 
 ## 1.1. Connection à Django administration
 ## 1.2. Accueil/Control/Controles - Ajouter
@@ -17,7 +17,7 @@ Il servira pour le nommage du dossier dans webdav;
 
 # 2. Créer un questionnaire 
 
-Pré-requis : l'équipe de contrôle vous adresse le questionnaire au format word.
+**Pré-requis : l'équipe de contrôle vous adresse le questionnaire au format word.**
 
 ## 2.1 QUESTIONNAIRES :
 ![image](https://user-images.githubusercontent.com/43180136/56131820-d5e11600-5f88-11e9-91a5-7631a2345f16.png)
@@ -50,7 +50,7 @@ Pré-requis : l'équipe de contrôle vous adresse le questionnaire au format wor
  - Enregistrer
 ![image](https://user-images.githubusercontent.com/43180136/56132000-38d2ad00-5f89-11e9-9a96-58e67e7497e0.png)
 
-## 2.4 Faire valider le questionnaire à l'équipe de contrôle et attendre leur confirmation  
+## **2.4 Faire valider le questionnaire à l'équipe de contrôle et attendre leur confirmation**  
 
 # 3. Ajouter un utilisateur
 ![image](https://user-images.githubusercontent.com/43180136/56132039-4ab45000-5f89-11e9-9467-0f6ca25d5783.png)
