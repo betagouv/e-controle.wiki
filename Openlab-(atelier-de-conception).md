@@ -11,14 +11,14 @@
   - [Actualités](https://mattermostjf.ccomptes.fr/communaute-dev/channels/town-square)
   - [e-contrôle](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
   - Exemple de message :  
-> Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
-> Auriez-vous 30 min à nous consacrer pour un openlab (atelier de conception) sur le thème "Envoyer mon questionnaire sur e-contrôle". 
-> Pourquoi ? Parce que vous êtes les mieux placés pour nous indiquer ce qui serait le mieux pour vous !
-> Quand ? Selon vos dispo ! 
-> Où ? à la Cour ou en visio ! 
-> Avec qui ? moi et mes collègues développeurs !
-> Nous contacter : e-controle-beta@ccomptes.fr
-> Faut-il des prérequis ? Oui, juste votre motivation !
+  Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
+  Auriez-vous 30 min à nous consacrer pour un openlab (atelier de conception) sur le thème "Envoyer mon questionnaire sur e-contrôle". 
+  Pourquoi ? Parce que vous êtes les mieux placés pour nous indiquer ce qui serait le mieux pour vous !
+  Quand ? Selon vos dispo ! 
+  Où ? à la Cour ou en visio ! 
+  Avec qui ? moi et mes collègues développeurs !
+  Nous contacter : e-controle-beta@ccomptes.fr
+  Faut-il des prérequis ? Oui, juste votre motivation !
 * Envoyer un email aux **seuls** magistrats et vérificateurs de la [liste des personnes déjà rencontrées
 ](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
 * Demander aux collègues que l'on croise à la machine à café ou l'atrium
@@ -27,8 +27,8 @@
 
 * réserver une salle via le [portail de la cour spécifique "salle"](http://dsicommunication/salles/) **uniquement accessible via le réseau de la Cour**.
 * Astuce :
- - préciser nombre de personnes entre 6 et 10
- - Indiquer qu'il faut un écran avec entrée HDMI
+  - préciser nombre de personnes entre 6 et 10
+  - Indiquer qu'il faut un écran avec entrée HDMI
 
 # Comment faire si une personne vient de l'extérieur de la Cour ?
 * faire une demande de badge visiteur sur le [portail de la Cour spécifique "visiteurs"](http://gus.ccomptes.fr/wfgen/) **uniquement accessible via le réseau de la Cour**
