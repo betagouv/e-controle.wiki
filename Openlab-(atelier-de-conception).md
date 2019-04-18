@@ -10,22 +10,24 @@
 * Poster un message sur Mattermost : 
   - [Actualités](https://mattermostjf.ccomptes.fr/communaute-dev/channels/town-square)
   - [e-contrôle](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
-  - Exemple de message :  
-Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
+  - Exemple de message : 
+ 
+> Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
 
-Auriez-vous 30 min à nous consacrer pour un openlab (atelier de conception) sur le thème "Envoyer mon questionnaire sur e-contrôle". 
+> Auriez-vous 30 min à nous consacrer pour un openlab (atelier de conception) sur le thème "Envoyer mon questionnaire sur e-contrôle". 
 
-Pourquoi ? Parce que vous êtes les mieux placés pour nous indiquer ce qui serait le mieux pour vous !
+> Pourquoi ? Parce que vous êtes les mieux placés pour nous indiquer ce qui serait le mieux pour vous !
 
-Quand ? Selon vos dispo ! 
+> Quand ? Selon vos dispo ! 
 
-Où ? à la Cour ou en visio ! 
+> Où ? à la Cour ou en visio ! 
 
-Avec qui ? moi et mes collègues développeurs !
+> Avec qui ? moi et mes collègues développeurs !
 
-Nous contacter : e-controle-beta@ccomptes.fr
+> Nous contacter : e-controle-beta@ccomptes.fr
 
-Faut-il des prérequis ? Oui, juste votre motivation !
+> Faut-il des prérequis ? Oui, juste votre motivation !
+
 * Envoyer un email aux **seuls** magistrats et vérificateurs de la [liste des personnes déjà rencontrées
 ](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
 * Demander aux collègues que l'on croise à la machine à café ou l'atrium
