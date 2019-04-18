@@ -1,0 +1,23 @@
+# Pourquoi faire un openlab ?
+* Besoin de faire tester des fonctionnalités nouvelles ou modifiée sur Heroku ou en DEV
+* Besoin de faire valider des fonctionnalités nouvelles ou modifiée sur Heroku ou en DEV
+
+# A quoi ressemble un openlab ?
+## Un ou plusieurs utilisateurs ?
+* Openlab individuel : agents travaillant en CRTC. Utiliser Skype avec les PC de la Cour (pas sous Windows 10). En cas de galère basculer sur ZOOM.
+* Openlab en groupe : réunir au moins 6 utilisateurs dans une salle de la cour
+## Où trouver les participants ?
+* Poster un message sur Mattermost : 
+  - [Actualités](https://mattermostjf.ccomptes.fr/communaute-dev/channels/town-square)
+  - [e-contrôle](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
+  - Exemple de message :  
+> Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
+Auriez-vous 30 min à nous consacrer pour un openlab (atelier de conception) sur le thème "Envoyer mon questionnaire sur e-contrôle". 
+Pourquoi ? Parce que vous êtes les mieux placés pour nous indiquer ce qui serait le mieux pour vous !
+Quand ? Selon vos dispo ! 
+Où ? à la Cour ou en visio ! 
+Avec qui ? moi et mes collègues développeurs !
+Faut-il des prérequis ? Oui, juste votre motivation !
+* Envoyer un email aux **seuls** magistrats et vérificateurs de la [liste des personnes déjà rencontrées
+](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
+* Demander aux collègues que l'on croise à la machine à café ou l'atrium
