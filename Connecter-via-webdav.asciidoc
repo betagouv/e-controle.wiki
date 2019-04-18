@@ -14,6 +14,9 @@ Il s'agit de l'AD de la Cour.
 
 # Paramétrer webdav sur le poste de l'utilisateur contrôleur grâce à Skype
 1. "Ordinateur" ou "Ce PC"
+
+![Sans titre](https://user-images.githubusercontent.com/43180136/56351774-22696300-61ce-11e9-9547-30e5ae4a71ed.jpg)
+
 2. Clique droit
 3. Ajouter un emplacement réseau
 4. Suivant
