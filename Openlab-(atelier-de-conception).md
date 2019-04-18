@@ -49,6 +49,6 @@
 * Expliquer l'organisation sans en dire trop pour ne pas biaiser les participants.
 Exemple : 
 Ca va se dérouler en 3 temps.
-1. Conne
+A finir
 
 * Mettre les collègues en situation sans rien expliquer pour 
