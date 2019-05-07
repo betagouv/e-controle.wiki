@@ -119,7 +119,7 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 - [Nos personas](https://docs.google.com/presentation/d/1KRmE5H7Rv6u1ScRa0qpgYffVfumV2j-anE-WlEtRVMA/edit?usp=sharing)
 - [Les hypothèses](https://docs.google.com/presentation/d/14tFeTo4AlUH2SfcR6bol5viX4xCZXcefCxqJru_TCEI/edit?usp=sharing)
 - [Capture photo des OpenLabs](https://drive.google.com/drive/folders/1TP4FATcSkxLTaMwBhJD7x7o0UjWg8xVT?usp=sharing)
-- [Trame de questions pour recueillir l'expérience des utilisateurs](https://docs.google.com/document/d/1hhUwra80FCXZQeUxyfCckQHStTLgbcv3vO1kKIlivyA/edit?usp=sharing)
+- [Trame de questions pour recueillir l'expérience des utilisateurs](https://docs.google.com/document/d/1hhUwra80FCXZQeUxyfCckQHStTLgbcv3vO1kKIlivyA/edit?usp=sharing) + [Liste "retour des premiers utilisateurs" pour connaître les demandes récurrentes](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories
 - [Liste des personnes rencontrées en entretien, openlabs ou pour des démos](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing) 
 
 ## Indicateurs d'impact
