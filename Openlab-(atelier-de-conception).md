@@ -52,3 +52,9 @@ Ca va se dérouler en 3 temps.
 A finir
 
 * Mettre les collègues en situation sans rien expliquer pour 
+
+
+#Sur quelle machine faire l'openlab
+
+* Heroku (non terminé) : https://e-controle-openlab.herokuapp.com/
+* en dev
