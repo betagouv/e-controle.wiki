@@ -51,3 +51,5 @@ image::https://user-images.githubusercontent.com/43180136/54923672-01815b00-4f0b
 5. vérifier la gestion des informations d'identification
 ![cap 1](https://user-images.githubusercontent.com/43180136/58264546-56f8ad80-7d7e-11e9-8286-75c37e1b09d4.jpg)
 ![cap 2](https://user-images.githubusercontent.com/43180136/58264650-7b548a00-7d7e-11e9-9656-29bbc61b90dc.jpg)
+6. Tester sur dev pour savoir si c'est le compte qui bug
+7. Tester sur un autre ordinateur pour savoir si c'est l'ordi qui bug
