@@ -41,4 +41,10 @@ image::https://user-images.githubusercontent.com/43180136/54923672-01815b00-4f0b
 
 
 ## Si impossible de connecter une personne étant passée à Windows 10 :
-
+1. vérifier l'AD
+2. vérifier l'affectation au bon contrôle
+3. vérifier que le contrôle contient déjà des documents (sinon l'arborescence n'est pas créée)
+4. vérifier que les personnes qui n’accèdent pas ouvrent leurs sessions avec le login prenom.nom@ccomptes.fr (ou prenom.nom@crtc.ccomptes.fr) et non sous l’ancienne forme pnom@ccomptes.fr
+5. vérifier la gestion des informations d'identification
+![cap 1](https://user-images.githubusercontent.com/43180136/58264546-56f8ad80-7d7e-11e9-8286-75c37e1b09d4.jpg)
+![cap 2](https://user-images.githubusercontent.com/43180136/58264650-7b548a00-7d7e-11e9-9656-29bbc61b90dc.jpg)
