@@ -4,7 +4,7 @@ Cette fonctionnalité permet aux contrôleurs d'avoir accès dans l'explorateur 
 Dans l'admin renseigner l'email professionnel de l'utilisateur.
 
 # Paramétrer webdav sur le poste de l'utilisateur contrôleur grâce à Skype
-[Tuto communicable aux équipes pour ajouter webdav](https://drive.google.com/file/d/1sbxWOBb_lJ7QMAeJiru3E4IdbFCy6Yr2/view?usp=sharing)
+https://drive.google.com/file/d/1sbxWOBb_lJ7QMAeJiru3E4IdbFCy6Yr2/view?usp=sharing[Tuto communicable aux équipes de contrôle pour créer leur dossier favori sous Windows 10]  
 Pensez à adresser l'hyperlien avec le code de référence.
 
 1. "Ordinateur" ou "Ce PC"
