@@ -53,6 +53,11 @@ Quelques conseils pour bien démarrer :
 
 ## Comment communiquer sur le produit ?
 - [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
+- [Premiers pas avec EC](https://docs.google.com/presentation/d/1E1AeHVZI2KaKiyRW7uhE6TGVuRhXdl-jtCaDfQhUMr8/edit?usp=sharing) :
+* A quoi, à qui, ça sert?
+* Les gains pour les utilisateurs
+* Un rapide aperçu
+* Démarrez demain 
 - Chaque lundi matin, on publie nos stats sur  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat):
    - On les renseigne directement [ici](https://infogram.com/login#/edit/1348b940-2545-44ac-a860-818c27ce693a) et on peut les voir [ici](https://infogram.com/indicateurs-1h0n250kv01l4pe?live)
    - ID et MDP sur keeweb
