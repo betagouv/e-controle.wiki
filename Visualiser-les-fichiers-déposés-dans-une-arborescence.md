@@ -2,12 +2,23 @@ Contrôleurs, vous en avez marre de télécharger les fichier déposés un par u
 
 <screenshot de l'explorateur windows>
 
-Pour ceci, il faut ajouter e-contrôle dans l'explorateur de fichiers Windows. (vous n'aurez à le faire qu'une seule fois) Suivez le guide, et bien sûr contactez-nous si vous êtes coincés à e-contrôle-beta@ccomptes.fr.
+Pour ceci, il faut ajouter e-contrôle dans l'explorateur de fichiers Windows. Vous n'aurez à le faire qu'une seule fois. Suivez le guide ci-dessous (ou [téléchargez-le](https://github.com/betagouv/e-controle/files/3325905/Ajouter.aux.favoris.pdf)), et bien sûr contactez-nous si vous êtes coincés, à e-controle-beta@ccomptes.fr.
 
 ![Commencer dans l'explorateur de fichiers](https://user-images.githubusercontent.com/911434/60108928-bd9c2d00-9769-11e9-9fa8-068142707223.png) 
 
 ![Configurer votre emplacement réseau](https://user-images.githubusercontent.com/911434/60108931-bd9c2d00-9769-11e9-974c-abb9bea28de8.png)
 
-![Configurer votre emplacement réseau (suite)](https://user-images.githubusercontent.com/911434/60108932-bd9c2d00-9769-11e9-95d7-8787def394fd.png)
 
-![Créer votre raccourci sur le bureau](https://user-images.githubusercontent.com/911434/60108933-bd9c2d00-9769-11e9-906c-d89a88a59bdd.png)
+<img width="700" alt="etape5" src="https://user-images.githubusercontent.com/911434/60111034-79ab2700-976d-11e9-941e-07125143c9e3.png">
+<img width="700" alt="etape6" src="https://user-images.githubusercontent.com/911434/60111035-79ab2700-976d-11e9-99cb-a1a8940e24c6.png">
+<img width="700" alt="etape7" src="https://user-images.githubusercontent.com/911434/60111036-79ab2700-976d-11e9-9b14-6f1f16ec8150.png">
+<img width="700" alt="etape8" src="https://user-images.githubusercontent.com/911434/60111038-79ab2700-976d-11e9-877b-5a954411406c.png">
+<img width="700" alt="etape9" src="https://user-images.githubusercontent.com/911434/60111039-79ab2700-976d-11e9-9e2a-0ee1b28f0abf.png">
+<img width="900" alt="etape10" src="https://user-images.githubusercontent.com/911434/60111041-7a43bd80-976d-11e9-99ad-0a026507c1d0.png">
+
+![Créer votre raccourci sur le bureau](https://user-images.githubusercontent.com/911434/60112498-330afc00-9770-11e9-9560-cd17f578dc2c.png)
+
+![Créer votre raccourci sur le bureau, suite](https://user-images.githubusercontent.com/911434/60112694-88dfa400-9770-11e9-83e0-7d44b0c9b91f.png)
+
+Et voilà! 
+
