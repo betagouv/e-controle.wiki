@@ -14,7 +14,11 @@ Vous devez ajouter e.contrôle dans l'explorateur de fichiers Windows.
 
 Vous n'aurez à le faire qu'**une seule fois**. 
 
-Suivez le guide ci-dessous (ou [**téléchargez-le**](https://github.com/betagouv/e-controle/files/3330277/Ajouter.aux.favoris.pdf)), et bien sûr contactez-nous si vous êtes coincés, à e-controle-beta@ccomptes.fr.
+* Suivez le guide disponible ici [**téléchargez-le**](https://github.com/betagouv/e-controle/files/3330277/Ajouter.aux.favoris.pdf)
+
+* ou suivez les instructions ci-dessous,
+
+* ou contactez-nous si vous avez besoin d'aide: e-controle-beta@ccomptes.fr.
 
 ### 1. Commencez dans l'explorateur de fichier
 ![Commencer dans l'explorateur de fichiers](https://user-images.githubusercontent.com/911434/60108928-bd9c2d00-9769-11e9-9fa8-068142707223.png) 
@@ -35,9 +39,9 @@ Suivez le guide ci-dessous (ou [**téléchargez-le**](https://github.com/betagou
 
 ![Créer votre raccourci sur le bureau, suite](https://user-images.githubusercontent.com/911434/60112694-88dfa400-9770-11e9-83e0-7d44b0c9b91f.png)
 
-Bravo, c'est ajouté ! Vous avez dorénavant accès aux réponses directement dans ce raccourci.
+🥇 Bravo, c'est ajouté ! Vous avez dorénavant accès aux réponses directement dans ce raccourci.
 
 ### _Vous n'y êtes peut-être pas arrivé ?_
 
-Nous sommes désolé. Nous avons encore des progrès à faire pour améliorer cette fonctionnalité.
+Nous sommes désolés. Nous avons encore des progrès à faire pour améliorer cette fonctionnalité.
 Contactez-nous si vous êtes coincés ou si vous souhaitez nous suggérer une amélioration : e-controle-beta@ccomptes.fr.
