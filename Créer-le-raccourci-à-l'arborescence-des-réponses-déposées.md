@@ -1,8 +1,15 @@
-Contrôleurs, vous en avez marre de télécharger les fichier déposés un par un? Nous vous proposons de les visualiser dans une arborescence de fichiers, dans votre explorateur de fichiers Windows : 
+Ce petit guide va vous permettre d'ajouter le raccourci vers l'arborescence des réponses directement sur votre bureau.
 
-<screenshot de l'explorateur windows>
+## Quel intérêt ?
+e.contrôle vous permet de récolter les réponses à vos questionnaires de façon structurée. Toutes les réponses sont accessibles sur le site internet.
+e-contrôle vous propose, en plus, d'**accéder à l'arborescence des fichiers déposés** directement depuis un raccourci sur votre bureau d'ordinateur.
+<img width="700" alt="gain" src=https://user-images.githubusercontent.com/43180136/60184225-f4d11380-9827-11e9-8b50-39f4b8ec6dc7.PNG">
+Ces fichiers sont automatiquement déposés, classés et renommés lorsque l'organisme interrogé dépose ses réponses sur la plateforme e.contrôle.
 
-Pour ceci, il faut ajouter e-contrôle dans l'explorateur de fichiers Windows. Vous n'aurez à le faire qu'une seule fois. Suivez le guide ci-dessous (ou [téléchargez-le](https://github.com/betagouv/e-controle/files/3325905/Ajouter.aux.favoris.pdf)), et bien sûr contactez-nous si vous êtes coincés, à e-controle-beta@ccomptes.fr.
+
+## Comment faire ?
+Vous devez ajouter e.contrôle dans l'explorateur de fichiers Windows. 
+Vous n'aurez à le faire qu'une seule fois. Suivez le guide ci-dessous (ou [**téléchargez-le**](https://github.com/betagouv/e-controle/files/3325905/Ajouter.aux.favoris.pdf)), et bien sûr contactez-nous si vous êtes coincés, à e-controle-beta@ccomptes.fr.
 
 ![Commencer dans l'explorateur de fichiers](https://user-images.githubusercontent.com/911434/60108928-bd9c2d00-9769-11e9-9fa8-068142707223.png) 
 
