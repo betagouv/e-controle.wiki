@@ -37,6 +37,6 @@ Suivez le guide ci-dessous (ou [**téléchargez-le**](https://github.com/betagou
 
 Bravo, c'est ajouté ! Vous avez dorénavant accès aux réponses directement dans ce raccourci.
 
-### Vous n'y êtes pas arrivé ?
+_### Vous n'y êtes peut-être pas arrivé ?_
 Nous sommes désolé. Nous avons encore des progrès à faire pour améliorer cette fonctionnalité.
 Contactez-nous si vous êtes coincés ou si vous souhaitez nous suggérer une amélioration : e-controle-beta@ccomptes.fr.
