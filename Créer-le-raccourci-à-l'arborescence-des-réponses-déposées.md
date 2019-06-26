@@ -1,9 +1,11 @@
-Ce petit guide va vous permettre d'ajouter le raccourci vers l'arborescence des réponses directement sur votre bureau.
+Ce petit tuto illustré va vous permettre d'ajouter le raccourci vers l'arborescence des réponses directement sur votre bureau.
 
 ## Quel intérêt ?
 e.contrôle vous permet de récolter les réponses à vos questionnaires de façon structurée. Toutes les réponses sont accessibles sur le site internet.
 e-contrôle vous propose, en plus, d'**accéder à l'arborescence des fichiers déposés** directement depuis un raccourci sur votre bureau d'ordinateur.
-<img width="700" alt="gain" src=https://user-images.githubusercontent.com/43180136/60184225-f4d11380-9827-11e9-8b50-39f4b8ec6dc7.PNG">
+
+<img width="700" alt="gain" src="https://user-images.githubusercontent.com/43180136/60184225-f4d11380-9827-11e9-8b50-39f4b8ec6dc7.PNG">
+
 Ces fichiers sont automatiquement déposés, classés et renommés lorsque l'organisme interrogé dépose ses réponses sur la plateforme e.contrôle.
 
 
