@@ -32,5 +32,8 @@ Suivez le guide ci-dessous (ou [**téléchargez-le**](https://github.com/betagou
 
 ![Créer votre raccourci sur le bureau, suite](https://user-images.githubusercontent.com/911434/60112694-88dfa400-9770-11e9-83e0-7d44b0c9b91f.png)
 
-Et voilà! 
+Bravo, c'est ajouté ! Vous avez dorénavant accès aux réponses directement dans ce raccourci.
 
+### Vous n'y êtes pas arrivé ?
+Nous sommes désolé. Nous avons encore des progrès à faire pour améliorer cette fonctionnalité.
+Contactez-nous si vous êtes coincés ou si vous souhaitez nous suggérer une amélioration : e-controle-beta@ccomptes.fr.
