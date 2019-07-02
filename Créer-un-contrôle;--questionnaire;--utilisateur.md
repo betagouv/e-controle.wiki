@@ -15,6 +15,8 @@
 Il servira pour le nommage du dossier dans webdav;
 ![image](https://user-images.githubusercontent.com/43180136/56131774-b2b66680-5f88-11e9-8694-6a120bf1ebc9.png)
 
+**# Dorénavant les équipes de contrôle sont autonomes pour la suite.**
+
 # 2. Créer un questionnaire 
 
 **Pré-requis : l'équipe de contrôle vous adresse le questionnaire au format word.**
