@@ -16,6 +16,21 @@
 ### 1.2.2. Code de référence : JUG/CCG/CB_ANNEE_TYPE D’ORGANISME_NOM ORGA
 Il servira pour le nommage du dossier dans webdav;
 ![image](https://user-images.githubusercontent.com/43180136/56131774-b2b66680-5f88-11e9-8694-6a120bf1ebc9.png)
+### 1.2.3 Créer un utilisateur (contrôleur) et lui affecter ce contrôle
+### 1.2.4 Envoyer email à l'utilisateur: 
+_Bonjour,_
+
+_Le contrôle vient d’être ouvert._
+_Vous pouvez :_
+_1.	Vous connecter à e.contrôle : https://e-controle-beta.ccomptes.fr/_
+_2.	Ajouter les membres de votre équipe de contrôle_
+_3.	Créer votre premier questionnaire_
+_4.	Ajouter les agents chargés de déposer les réponses _
+
+_N’hésitez pas à revenir vers nous,_
+
+_Cdt,_
+
 
 # **Dorénavant les équipes de contrôle sont autonomes pour la suite.**
 
