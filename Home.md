@@ -21,14 +21,15 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
     - Github - @Beta
     - Logiciels de la Cour ??? - @christophe
     - Slack - @beta
+    - Tchap - @Lery
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
 ## Comment communique-t-on entre nous ?
-- Entre membre de l'équipe : Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
-- Avec les collègues qui nous aident à la Cour des comptes : MattermostJf 
-   - Pour l'exploitation : [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-   - Pour solliciter des potentiels utilisateurs :  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
+- Entre membre de l'équipe : Tchap dans le channel "e-contrôle dev" et plus rarement sur Slack [:speech_balloon:`#startup-cc`](https://startups-detat.slack.com/messages/startup-cc/)
+- Avec les collègues qui nous aident à la Cour des comptes :  
+   - Pour l'exploitation : Tchap dans le channel "e-contrôle dev"
+   - Pour solliciter des potentiels utilisateurs :  Tchap dans le channel "e-contrôle"
 
 ## Quelle est notre méthode de travail ?
 Quelques conseils pour bien démarrer :
@@ -39,8 +40,7 @@ Quelques conseils pour bien démarrer :
 ## Quels sont nos rituels ?
 - Le Standup quotidien:
   - Tous les jours à 10h et pas plus de 15 min
-      - Arthur est présent le lundi, mardi et mercredi
-      - Christophe est présent le lundi
+      - Arthur est présent quand il le souhaite
   - Chacun explique ce qu'il a fait hier et ce qu'il fera aujourd'hui;
   - C'est aussi l'occasion de demander de l'aide;
   - On en profite pour mettre à jour le Trello;
@@ -49,7 +49,7 @@ Quelques conseils pour bien démarrer :
    - [La rétrospective](https://trello.com/b/Gj8hccEz/retrospective-cc) en fin de sprint (mardi le plus souvent)
    - [La réunion de lancement](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) du sprint (mercredi le plus souvent)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
-- Notre [channel Jitsy](https://meet.jit.si/Econtrole) pour les visios
+- Nous utilisons ZOOM pour les visios
 
 ## Comment communiquer sur le produit ?
 - [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
@@ -58,7 +58,7 @@ Quelques conseils pour bien démarrer :
   * Les gains pour les utilisateurs
   * Un rapide aperçu
   * Démarrez demain 
-- Chaque lundi matin, on publie nos stats sur  [:speech_balloon: `#E-contrôle`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat):
+- Chaque premier jour du mois, on publie nos stats d'usage:
    - On les renseigne directement [ici](https://infogram.com/login#/edit/1348b940-2545-44ac-a860-818c27ce693a) et on peut les voir [ici](https://infogram.com/indicateurs-1h0n250kv01l4pe?live)
    - ID et MDP sur keeweb
 - Articles de blog :
@@ -87,6 +87,7 @@ Quelques conseils pour bien démarrer :
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 - Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
+- Le Trello ["cycle de vie des fonctionnalités"](https://trello.com/b/4rm6t9ed/cycle-de-vie-des-fonctionnalit%C3%A9s) 
 - Le [schéma d'architecture](https://github.com/betagouv/e-controle/wiki/Architecture)
 
 ## À propos de Git
