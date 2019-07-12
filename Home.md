@@ -36,6 +36,7 @@ Quelques conseils pour bien démarrer :
   - Les [grands principes](https://beta.gouv.fr/incubateurs/)
   - Suis [le MOOC](https://beta.gouv.fr/alpha/mooc/) de la formation Alpha
   - Inscrits toi à la [prochaine formation Alpha](https://beta.gouv.fr/alpha/#presentation) (just one day)
+
 Formaliser notre action auprès des financeurs
   - [Conseils de Beta](https://pad.etalab.studio/KNi9u_mnS4KC39_jL_-xzQ#) 
 
