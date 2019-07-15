@@ -51,10 +51,16 @@ Exemple :
 Ca va se dérouler en 3 temps.
 A finir
 
-* Mettre les collègues en situation sans rien expliquer pour 
+* Mettre les collègues en situation sans rien expliquer
 
 
 #Sur quelle machine faire l'openlab
 
 * Heroku (non terminé) : https://e-controle-openlab.herokuapp.com/
 * en dev
+
+
+#Source d'inspiration
+
+* Pour poser le bon défi : ["Et si..."](http://cartes-brainstorming.haigo.fr/
+)
