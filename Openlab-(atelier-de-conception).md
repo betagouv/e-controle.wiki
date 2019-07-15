@@ -54,13 +54,13 @@ A finir
 * Mettre les collègues en situation sans rien expliquer
 
 
-#Sur quelle machine faire l'openlab
+# Sur quelle machine faire l'openlab
 
 * Heroku (non terminé) : https://e-controle-openlab.herokuapp.com/
 * en dev
 
 
-#Source d'inspiration
+# Source d'inspiration
 
 * Pour poser le bon défi : ["Et si..."](http://cartes-brainstorming.haigo.fr/
 )
