@@ -116,7 +116,14 @@ Quand on créer une PR sur github, un déploiement est déclenché sur heroku.
 
 Pour gérer les application heroku, il faut demander l'accès à l'un des dev - le pipeline s'appelle `demo-e-controle`.
 
-Chaque PR à sa propre URL. Le site principal est ici: https://demo-e-controle.herokuapp.com/
+Chaque PR à sa propre URL. 
+
+Les sites principaux sont ici:
+- Contrôleur : https://e-controle-beta.herokuapp.com/demo-controleur
+- Contrôlé : https://e-controle-beta.herokuapp.com/demo
+- @Estelle utilise aussi celui-ci: https://e-controle-estelle.herokuapp.com/
+- https://demo-e-controle.herokuapp.com/
+
 
 Le site heroku est branché sur debugmail.io: quand on veut se logger à la plateforme e-controle, un email est envoyé dans debugmail.io avec le lien de connection.
 
