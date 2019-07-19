@@ -22,8 +22,6 @@
 | Déphasage du site | certificat, SSL, alerte secu GitHub | Vérifier F5, revue des packages et des inventaires |
 | Corruption des données | webdav uniquement en interne, ANSSI repot e.contrôle |  |
 
-# Agilité et SSI
-
 ## Ressources 
 - [Guide de l'ANSSI "Agilité & Sécurité numérique"](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf)
 Exemples de documents à arriver après l'atelier sécurité :
