@@ -1,12 +1,12 @@
 # Analyse des risques
 
-## La valeur métier
+## La valeur métier (a faire en équipe)
 | **Users stories** | **Disponibilité** | **Intégrité** | **Confidentialité** | **Preuve** |
 |---------------|---------------|---------------|---------------|---------------|
-| Un contrôleur créé un questionnaire | ** | * | * | * |
-| Un contrôleur peut créer des accès à un espace de dépôt à d'autres agents (contrôleurs et contrôlés)| * | * | ** | ** |
-| Un contrôlé peut déposer des réponses | * | ** | ** | ** |
-| Un contrôleur a accès aux réponses déposées | * | ** | ** | ** |
+| Un contrôleur créé un espace de dépôt ou un questionnaire | ** |  | * |  |
+| Un contrôleur peut créer des accès à d'autres agents (contrôleurs et contrôlés)| * | * | ** | ** |
+| Un contrôlé peut déposer des réponses |  | * | ** | ** |
+| Un contrôleur a accès aux réponses déposées |  | ** | ** |  |
 
 / * Besoin important / ** Besoin très important
 
