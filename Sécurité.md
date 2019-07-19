@@ -1,6 +1,7 @@
 # Agilité et SSI
 
 ## Ressources 
+- [Guide de l'ANSSI "Agilité & Sécurité numérique"](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf)
 Exemples de documents à arriver après l'atelier sécurité :
 - [Analyse des risques](https://github.com/betagouv/aplus/wiki/Analyses-de-risques)
 - [Analyse des risques exemple "le taxi"](https://github.com/openmaraude/le.taxi/wiki/Analyse-des-risques)
