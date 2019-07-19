@@ -7,6 +7,7 @@
 | Un contrôleur peut créer des accès à un espace de dépôt à d'autres agents (contrôleurs et contrôlés)| * | * | ** | ** |
 | Un contrôlé peut déposer des réponses | * | ** | ** | ** |
 | Un contrôleur a accès aux réponses déposées | * | ** | ** | ** |
+
 / * Besoin important / ** Besoin très important
 
 ## Composants du système
