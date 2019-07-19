@@ -10,7 +10,7 @@
 |---------------|---------------|---------------|
 | Fuite des données à la presse | Perte d'image -> perte de clients, risque juridique | *** |
 | Suite à une erreur humaine des administrateurs, les données sont supprimées dans l'admin | perte de données + interruption de service -> perte de clients| *** |
-| Fuite de données par un état | perte d'image -> perte de client | ** |
+| Captation de données sensibles par un Etat tiers | perte d'image -> perte de client, risque juridique | ** |
 | Un hacker "script kiddies" fait un déphasage du site | Perte d'image > perte de confiance | * |
 | Un attributaire de marchés publics corrompt des données déposées par un organisme contrôlé | Fausses données, Perte d'image > perte de confiance | * |
 
