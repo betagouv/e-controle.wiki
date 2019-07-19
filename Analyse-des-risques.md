@@ -17,7 +17,7 @@
 * script de déploiement
 
 ## Evènements redoutés
-| **Evenements redoutés** | **Impact métier** | Sévérité |
+| **Evenements redoutés** | **Impact métier** | Probabilité |
 |---------------|---------------|---------------|
 | Fuite des données à la presse | Perte d'image -> perte de clients, risque juridique | *** |
 | Suite à une erreur humaine des administrateurs, les données sont supprimées dans l'admin | perte de données + interruption de service -> perte de clients| *** |
