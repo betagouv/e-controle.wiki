@@ -30,7 +30,7 @@
 |---------------|---------------|---------------|
 | Fuite/captation des données | Restriction d'accès API et Front, Lien unique de connexion par email | vérifier log des actions (qui ajoute qui)Rappel aux contrôlés/contrôleurs du secret de l'instruction, Alerte si contrôleur n'a pas un email ccomptes.fr, log de suivi des IP pour le magic link |
 | Suppression des données | Pas d'accès des devs au serveur de PROD, sauvegarde journalière sur X jours en lecture seule | Redéfinir la granularité des autorisations pour les comptes admin |
-| Déphasage du site | certificat, SSL, alerte secu GitHub | Vérifier F5, revue des packages et des inventaires |
+| Déphasage du site | certificat, SSL, alerte secu GitHub | Vérifier F5, revue des dépendances pour la sécurité |
 | Corruption des données | webdav uniquement en interne, ANSSI repot e.contrôle |  |
 
 ## Ressources 
