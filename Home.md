@@ -138,6 +138,7 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 - [Trame de questions pour recueillir l'expérience des utilisateurs](https://docs.google.com/document/d/1hhUwra80FCXZQeUxyfCckQHStTLgbcv3vO1kKIlivyA/edit?usp=sharing) + [Liste "retour des premiers utilisateurs" pour connaître les demandes récurrentes](https://trello.com/b/DhsGTOQg/e-contr%C3%B4le-user-stories)
 - [Liste des personnes rencontrées en entretien, openlabs ou pour des démos](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing) 
 - [Tips UX dans des cas d'usage courant](https://www.reallygoodux.io/)
+- [Modèle de préparation d'interview](https://docs.google.com/document/d/1R95tyYCqrXkdMpB5d9aABTcQl3u7m8C4kV-qAeFQWe4/edit?ts=5d346492)
 
 ## Indicateurs d'impact
 - A suivre et saisir [ici](https://docs.google.com/spreadsheets/d/1dN8gf_lnbRMrxYS8J1BGso32NKTAe5NwWMykS0Sv64Y/)
