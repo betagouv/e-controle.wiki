@@ -144,6 +144,6 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 - A suivre et saisir [ici](https://docs.google.com/spreadsheets/d/1dN8gf_lnbRMrxYS8J1BGso32NKTAe5NwWMykS0Sv64Y/)
 
 ## Bizdev
-- Stratégie de commercialisation interne : [liste des utilisateurs rencontrés (entretiens, openlabs et démo)](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit#gid=1919908804)
+- Stratégie de commercialisation interne : [liste des utilisateurs rencontrés (entretiens, openlabs et démo)](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
 - Stratégie de commercialisation externe : [Trello Bizdev](https://trello.com/b/wAZiXdQ0/startup-cc-bizdev)
 - [Portefeuille des contrôles :](https://controleencours.ccomptes.fr/)
