@@ -1,3 +1,9 @@
+# Les principes à respecter concernant les fichiers déposés:
+* quérabilité : qu’on peut aller chercher
+* intangibilité : qui ne changera pas
+* traçabilité : dont on connaît l’historique
+* disponibilité : qu’on peut voir
+
 # Analyse des risques
 
 ## La valeur métier (a faire en équipe)
