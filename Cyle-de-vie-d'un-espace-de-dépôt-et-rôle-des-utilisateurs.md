@@ -1,7 +1,7 @@
 ## Cycle de vie d'un espace de dépôt
 
 DRAFT
-![image](https://user-images.githubusercontent.com/43180136/62057699-6eda2b00-b220-11e9-869f-8866bfbd9bfb.png)
+![image](https://user-images.githubusercontent.com/43180136/62058135-338c2c00-b221-11e9-9fa3-2f1797771f3c.png)
 
 
 ## Listes des rôles
