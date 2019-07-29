@@ -1,9 +1,32 @@
 # **Pourquoi lire cette fiche ?**
-- si une équipe de contrôle vous demande l'ouverture d'un contrôle 
+- Si un agent ou une équipe des JF, vous demander comment démarrer sur e.contrôle.
 
 **Pour le reste, les équipes sont dorénavant autonomes**
+- si une équipe de contrôle vous demande l'ouverture d'un contrôle 
 - si une équipe de contrôle vous demande la création d'un questionnaire (premier ou suivants)
 - si une équipe de contrôle vous demande la création de comptes contrôlés ou contrôleurs.
+- si une équipe de contrôle vous demande l'accès au webdav (explorateur de fichiers Windows) 
+
+# Message à leur envoyer :
+
+_Bonjour,_
+
+_e.contrôle vous permet de récolter plus facilement les réponses à vos questionnaires.
+_ Pour démarrer, vous pouvez vous connecter à e.contrôle : https://e-controle-beta.ccomptes.fr/_
+_ Vous pourrez ainsi : 
+_1.     Créer autant d'espace de dépôt que vous le souhaitez. Ils sont étanches.
+_2.	Ajouter les membres de votre équipe de contrôle à chaque espace de dépôt_
+_3.	Créer votre premier questionnaire_
+_4.	Ajouter les agents chargés de déposer les réponses_
+
+_Retrouvez sur [SESAM](https://lintranet-sesam.ccomptes.fr/collection/e-controle?q=node/1144), une [présentation générale pour démarrer](https://lintranet-sesam.ccomptes.fr/sites/default/files/ged/Ressources/Aide_aux_outils/Supports/E_controle/2019.07.19_Premiers_Pas_EC.pdf).   
+_Enfin, n’hésitez pas à revenir vers nous,_
+
+_Cdt,_
+
+
+
+# **Dorénavant les équipes de contrôle sont autonomes pour la suite.**
 
 # 1. Créer un contrôle
 
@@ -30,9 +53,6 @@ _4.	Ajouter les agents chargés de déposer les réponses _
 _N’hésitez pas à revenir vers nous,_
 
 _Cdt,_
-
-
-# **Dorénavant les équipes de contrôle sont autonomes pour la suite.**
 
 # 2. Créer un questionnaire 
 
