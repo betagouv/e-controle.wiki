@@ -43,8 +43,11 @@ Pré-requis: le questionnaire sera identique à 100% dans chaque espace de dép�
 4. Nous dupliquons soit un à un soit via la méthode "megacontrôle"
 
 ## Dupliquer juste une fois : 
+1. Etape 1 - questionnaires
 ![Etape 1 - questionnaires](https://user-images.githubusercontent.com/43180136/62031664-34ed3280-b1e8-11e9-8873-1ad7c4ff04b9.png)
+2. Etape 2 - cliquer sur le questionnaire à dupliquer
 ![Etape 2 - cliquer sur le questionnaire à dupliquer](https://user-images.githubusercontent.com/43180136/62031702-4cc4b680-b1e8-11e9-834a-bc2838e6ce0a.png)
+3. Etape 3 - Changer "contrôle" par celui que l'on souhaite rendre destinataire
 ![Etape 3 - Changer "contrôle" par celui que l'on souhaite rendre destinataire](https://user-images.githubusercontent.com/43180136/62031803-7bdb2800-b1e8-11e9-9dba-db5980d99299.png)
 Etape 4 - Cliquer sur "enregistrer en tant que nouveau" .
 
@@ -52,9 +55,11 @@ Etape 4 - Cliquer sur "enregistrer en tant que nouveau" .
 ## Dupliquer dans plusieurs espaces de dépôt à la fois
 
 Pré-requis : le nom de la procédure de contrôle doit être identique pour chaque espace de dépôt devant recevoir ce questionnaire.
-
+1. Etape 1 - questionnaires
 ![Etape 1 - questionnaires](https://user-images.githubusercontent.com/43180136/62031664-34ed3280-b1e8-11e9-8873-1ad7c4ff04b9.png)
+2. Etape 2 - cocher le questionnaire à dupliquer
 ![Etape 2 - cocher le questionnaire à dupliquer](https://user-images.githubusercontent.com/43180136/62031702-4cc4b680-b1e8-11e9-834a-bc2838e6ce0a.png)
+3. Etape 3 - cliquer sur "megacontrôle"
 ![Etape 3 - cliquer sur "megacontrôle"](https://user-images.githubusercontent.com/43180136/62031993-e5f3cd00-b1e8-11e9-90d4-2c920b126535.png)
 Etape 4 - vérifier que le nombre d'espace dans le quel le questionnaire sera dupliqué correspond au nombre indiqué par l'équipe de contrôle
 Etape 5 - valider
