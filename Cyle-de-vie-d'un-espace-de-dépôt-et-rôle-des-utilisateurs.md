@@ -5,13 +5,13 @@ FAIRE SXHEMA
 
 ## Listes des rôles
 
-Contrôleurs
+- Contrôleurs
     - Rapporteurs
     - Vérificateurs
     - Experts
     - Contre-rapporteurs
     - agents du CAM à l'appuie des équipes de contrôle
-Contrôlés
+- Contrôlés
     - Dirigeants de l'organisme interrogé
     - Assistant/e de l'organisme interrogé
 - Administrateur général
