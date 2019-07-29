@@ -29,7 +29,7 @@ DRAFT
 | Connexion à l'application                     | ✔ | ✔ | ✔ |
 | **Création générale**|Admin Général|Contrôleurs|Contrôlés|
 | Créer un espace de dépôt                             | ✔ | ✔ | ✖ |
-| Supprimer un espace de dépôt :construction:                             | ✔ | ✔ | ✖ |
+| Supprimer un espace de dépôt :warning: :construction:                             | ✔ | ✔ | ✖ |
 | Créer un questionnaire                         | ✔ | ✔ | ✖ |
 | Dupliquer un questionnaire                         | ✔ | ✖ | ✖ |
 | Déposer un ou plusieurs fichiers de réponse :warning:     | ✖ | ✖ | ✔ |
