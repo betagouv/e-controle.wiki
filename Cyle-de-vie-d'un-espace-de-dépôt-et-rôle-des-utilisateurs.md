@@ -12,7 +12,7 @@ DRAFT
     - Experts
     - Contre-rapporteurs
     - agents du CAM à l'appuie des équipes de contrôle
-- Contrôlés
+- Organismes interrogés
     - Dirigeants de l'organisme interrogé
     - Assistant/e de l'organisme interrogé
 - Administrateur général
@@ -24,10 +24,10 @@ DRAFT
 
 ## Fonctionnalités par rôle
 
-| |Admin Général|Contrôleurs|Contrôlés|
+| |Admin Général|Contrôleurs|Organismes interrogés|
 | -----------------------------                 |:-:|:-:|:-:|
 | Connexion à l'application                     | ✔ | ✔ | ✔ |
-| **Création générale**|Admin Général|Contrôleurs|Contrôlés|
+| **Création générale**|Admin Général|Contrôleurs|Organismes interrogés|
 | Créer un espace de dépôt                             | ✔ | ✔ | ✖ |
 | Supprimer un espace de dépôt :warning: :construction:                             | ✔ | ✔ | ✖ |
 | Créer un questionnaire                         | ✔ | ✔ | ✖ |
@@ -37,14 +37,14 @@ DRAFT
 | Visualisation des fichiers déposés dans le webdav         | ✔ | ✔ | ✖ |
 | Réception d'un email de notification lors de dépôt de pièce         | ✖ | ✔ | ✖ |
 | Déplacer une pièce déposée dans la corbeille :construction:     | ✖ | ✖ | ✔ |
-| **Utilisateurs**|Admin Général|Contrôleurs|Contrôlés|
+| **Utilisateurs**|Admin Général|Contrôleurs|Organismes interrogés|
 | Ajouter un utilisateur | ✔ | ✔ | ✖ |
 | Nommer un utilisateur "Contrôleur"                  | ✔ | ✔ | ✖ |
 | Nommer un utilisateur "Organisme interrogé"                   | ✔ | ✔ | ✖ |
 | Modifier la qualité et le nom d'un utilisateur| ✔ | ✔ | ✖ |
 | Désactiver un utilisateur | ✔ | ✔ | ✖ |
 | Supprimer un utilisateur :warning:                  | ✔ | ✖ | ✖ |
-| **Stats**|Admin Général|Contrôleurs|Contrôlés|
+| **Stats**|Admin Général|Contrôleurs|Organismes interrogés|
 | Voir les stats globale détaillé :construction:              | ✔ | ✖ | ✖ |
 
 - :construction: : Fonctionnalités à venir
