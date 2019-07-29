@@ -1,5 +1,5 @@
 # **Pourquoi lire cette fiche ?**
-- Si un agent ou une équipe des JF, vous demander comment démarrer sur e.contrôle.
+- Si un agent ou une équipe des JF, vous demande comment démarrer sur e.contrôle.
 
 **Pour le reste, les équipes sont dorénavant autonomes**
 - si une équipe de contrôle vous demande l'ouverture d'un espace de dépôt pour un contrôle 
