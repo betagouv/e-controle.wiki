@@ -17,7 +17,7 @@ _Pour démarrer, vous pouvez vous connecter à e.contrôle : https://e-controle-
 
 _Vous pourrez ainsi :_
 
-_1.     Créer autant d'espace de dépôt que vous le souhaitez. Ils sont étanches._
+_1.     Créer autant d'espace de dépôt que vous le souhaitez. Ils seront étanches et indépendants les uns des autres._
 
 _2.	Ajouter les membres de votre équipe de contrôle à chaque espace de dépôt_
 
