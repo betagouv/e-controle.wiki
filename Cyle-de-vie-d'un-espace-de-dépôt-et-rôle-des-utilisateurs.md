@@ -1,7 +1,8 @@
-## Cycle de vie d'une demande
+## Cycle de vie d'un espace de dépôt
 
-FAIRE SXHEMA
-![image](https://user-images.githubusercontent.com/1238254/57469651-6a3c5100-7287-11e9-89a2-f14d9bc07b1a.png)
+DRAFT
+![image](https://user-images.githubusercontent.com/43180136/62057699-6eda2b00-b220-11e9-869f-8866bfbd9bfb.png)
+
 
 ## Listes des rôles
 
