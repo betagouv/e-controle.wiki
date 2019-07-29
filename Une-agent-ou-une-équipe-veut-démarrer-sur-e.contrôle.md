@@ -11,11 +11,11 @@
 
 _Bonjour,_
 
-_e.contrôle vous permet de récolter plus facilement les réponses à vos questionnaires._
+_ e.contrôle vous permet de récolter plus facilement les réponses à vos questionnaires._
 
 _ Pour démarrer, vous pouvez vous connecter à e.contrôle : https://e-controle-beta.ccomptes.fr/_
 
-_ Vous pourrez ainsi : _
+_ Vous pourrez ainsi :_
 
 _1.     Créer autant d'espace de dépôt que vous le souhaitez. Ils sont étanches._
 
