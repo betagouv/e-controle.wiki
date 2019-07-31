@@ -32,7 +32,7 @@
 | Un attributaire de marchés publics corrompt des données déposées par un organisme contrôlé | Fausses données, Perte d'image > perte de confiance | * |
 
 ## Mesures existantes et besoin de sécurité
-| **Evènements redoutés** | **Mesures déjà prise** | Mesures que nous voulons mettre en place |
+| **Evènements redoutés** | **Mesures déjà prises** | **Mesures que nous voulons mettre en place** |
 |---------------|---------------|---------------|
 | Fuite/captation des données | - Restriction d'accès API et Front <br/> - Lien unique de connexion par email | - vérifier log des actions (qui ajoute qui)<br/> - Rappel aux contrôlés/contrôleurs du secret de l'instruction <br/> - Alerte si contrôleur n'a pas un email ccomptes.fr <br/> - log de suivi des IP pour le magic link <br/> - déconnexion après une période d'inactivité (à définir ensemble) |
 | Suppression des données | - Pas d'accès des devs au serveur de PROD <br/> - sauvegarde journalière sur X jours en lecture seule | - Redéfinir la granularité des autorisations pour les comptes admin |
