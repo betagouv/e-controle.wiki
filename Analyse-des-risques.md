@@ -35,9 +35,9 @@
 | **Evènements redoutés** | **Mesures déjà prise** | Mesures que nous voulons mettre en place |
 |---------------|---------------|---------------|
 | Fuite/captation des données | - Restriction d'accès API et Front <br/> - Lien unique de connexion par email | - vérifier log des actions (qui ajoute qui)<br/> - Rappel aux contrôlés/contrôleurs du secret de l'instruction <br/> - Alerte si contrôleur n'a pas un email ccomptes.fr <br/> - log de suivi des IP pour le magic link <br/> - déconnexion après une période d'inactivité (à définir ensemble) |
-| Suppression des données | Pas d'accès des devs au serveur de PROD, sauvegarde journalière sur X jours en lecture seule | Redéfinir la granularité des autorisations pour les comptes admin |
-| Déphasage du site | certificat, SSL, alerte secu GitHub | Vérifier F5, revue des dépendances pour la sécurité |
-| Corruption des données | webdav uniquement en interne, ANSSI repot e.contrôle |  |
+| Suppression des données | - Pas d'accès des devs au serveur de PROD <br/> - sauvegarde journalière sur X jours en lecture seule | - Redéfinir la granularité des autorisations pour les comptes admin |
+| Déphasage du site | -certificat <br/> - SSL <br/> - alerte secu GitHub | - Vérifier F5 <br/> - revue des dépendances pour la sécurité |
+| Corruption des données | - webdav uniquement en interne <br/> - ANSSI repot e.contrôle |  |
 
 ## Ressources 
 - [Guide de l'ANSSI "Agilité & Sécurité numérique"](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf)
