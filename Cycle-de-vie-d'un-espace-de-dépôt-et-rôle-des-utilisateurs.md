@@ -33,13 +33,13 @@ DRAFT
 | Supprimer un espace de dépôt :warning: :construction:                             | ✔ | ✔ | ✖ |
 | Créer un questionnaire                         | ✔ | ✔ | ✖ |
 | Dupliquer un questionnaire                         | ✔ | ✖ | ✖ |
-| Déposer un ou plusieurs fichiers de réponse :warning:     | ✖ | ✖ | ✔ |
-| Visualisation des fichiers déposés dans l'interface web     | ✔ | ✔ | ✔ |
-| Visualisation des fichiers déposés dans le webdav         | ✔ | ✔ | ✖ |
+| Déposer un ou plusieurs fichiers de réponse     | ✖ | ✖ | ✔ |
+| Visualisation des fichiers déposés dans l'interface web  :warning:   | ✔ | ✔ | ✔ |
+| Visualisation des fichiers déposés dans le webdav :warning:        | ✔ | ✔ | ✖ |
 | Réception d'un email de notification lors de dépôt de pièce         | ✖ | ✔ | ✖ |
 | Déplacer une pièce déposée dans la corbeille :construction:     | ✖ | ✖ | ✔ |
 | **Utilisateurs**|Admin Général|Contrôleurs|Organismes interrogés|
-| Ajouter un utilisateur | ✔ | ✔ | ✖ |
+| Ajouter un utilisateur :warning: | ✔ | ✔ | ✖ |
 | Nommer un utilisateur "Contrôleur"                  | ✔ | ✔ | ✖ |
 | Nommer un utilisateur "Organisme interrogé"                   | ✔ | ✔ | ✖ |
 | Modifier la qualité et le nom d'un utilisateur| ✔ | ✔ | ✖ |
