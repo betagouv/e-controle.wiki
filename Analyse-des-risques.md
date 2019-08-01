@@ -16,11 +16,17 @@
 
 / * Besoin important / ** Besoin très important
 
-## Composants du système
+## Composants du système que nous gérons
 * code
 * les données stockées
 * les dépendances
 * script de déploiement
+
+## Composants tiers que nous ne gérons pas
+### DSI (A vérifier avec la DSI)
+* Serveurs
+* Serveur d'envoi d'email
+* Active Directory
 
 ## Evènements redoutés
 | **Evenements redoutés** | **Impact métier** | Probabilité |
