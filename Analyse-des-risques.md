@@ -40,10 +40,10 @@
 # Mesures existantes et besoin de sécurité
 | **Evènements redoutés** | **Mesures déjà prises** | **Mesures que nous voulons mettre en place** |
 |---------------|---------------|---------------|
-| Fuite/captation des données | - L'utilisateur n'a accès qu'aux données de ses contrôles <br/> - Lien unique de connexion par email | - Vérifier qu'on trace toutes les actions <br/> - Rappel aux contrôlés/contrôleurs du secret de l'instruction <br/> - Bloquer si un utilisateur ayant un rôle "contrôleur" n'a pas un email "@ccomptes.fr" <br/> - Etre alerté si un utilisateur accède à l'application avec une IP différente de l'IP utilisé pour se connecter (nous utilisons un mode de connexion par magic link) <br/> - déconnexion après une période d'inactivité (à définir ensemble) |
-| Suppression des données | - Pas d'accès des devs au serveur de PROD <br/> - sauvegarde journalière sur X jours en lecture seule | - Redéfinir la granularité des autorisations pour les comptes admin |
-| Déphasage du site | -certificat <br/> - SSL <br/> - alerte secu GitHub | - Demander à la DSI les mesures de protection sur le reverse proxy (F5) <br/> - revue des dépendances pour la sécurité |
-| Corruption des données | - webdav uniquement en interne <br/> - Surveillance automatique du code par l'ANSSI |  |
+| Fuite/captation des données | - L'utilisateur n'a accès qu'aux données de ses contrôles <br/> - Lien unique de connexion par email | - Vérifier qu'on trace toutes les actions <br/> - Rappel aux contrôlés/contrôleurs du secret de l'instruction <br/> - Bloquer si un utilisateur ayant un rôle "contrôleur" n'a pas un email "@ccomptes.fr" <br/> - Etre alerté si un utilisateur accède à l'application avec une IP différente de l'IP utilisée pour se connecter (nous utilisons un mode de connexion par magic link) <br/> - Paramétrer la déconnexion automatique pour les utilisateurs après une période d'inactivité sur l'application (période à définir) |
+| Suppression des données | - Seul la DSI à accès aux serveurs de PROD <br/> - Sauvegarde journalière sur X jours en lecture seule | - Redéfinir les droits des administrateurs de l'application afin de réduire le nombre de données accessibles |
+| Déphasage du site | - Connexion Https (SSL) <br/> - Alerte de sécurité envoyée par GitHub sur les dépendances de l'application | - Demander à la DSI les mesures de protection sur le reverse proxy (F5) <br/> - Recenser les dépendances et évaluer leur risque |
+| Corruption des données | - Accès aux serveurs de données uniquement sur le réseau interne de la Cour <br/> - Surveillance automatique du code sur GitHub par l'ANSSI |  |
 
 # Ressources 
 - [Guide de l'ANSSI "Agilité & Sécurité numérique"](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf)
