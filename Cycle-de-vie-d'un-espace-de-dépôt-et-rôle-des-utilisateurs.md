@@ -19,6 +19,7 @@ DRAFT
     - Intrapreneur e.contrôle
     - Développeurs/se e.contrôle
     - Intégrateur de la DSI de la Cour des comptes
+    - Coach de l'équipe
 - Administrateur système
     - Développeurs/se de l'équipe e.contrôle
 
