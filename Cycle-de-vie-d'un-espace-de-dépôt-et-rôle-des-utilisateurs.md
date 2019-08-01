@@ -25,6 +25,8 @@ DRAFT
 
 ## Fonctionnalités par rôle
 
+Les fonctionnalités des "administreurs générals" seront à redéfinir.
+
 | |Admin Général|Contrôleurs|Organismes interrogés|
 | -----------------------------                 |:-:|:-:|:-:|
 | Connexion à l'application                     | ✔ | ✔ | ✔ |
