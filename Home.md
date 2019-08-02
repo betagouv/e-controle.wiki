@@ -118,7 +118,8 @@ Pour gérer les application heroku, il faut demander l'accès à l'un des dev - 
 
 Chaque PR à sa propre URL. 
 
-Les sites principaux sont ici:
+Les sites principaux de demo sont ici (On va devoir faire le ménage…):
+- Openlab : https://e-controle-openlab.herokuapp.com/demo (rôle : contrôlé) ou https://e-controle-openlab.herokuapp.com/demo-controleur (rôle : contrôleur)
 - Contrôleur : https://e-controle-beta.herokuapp.com/demo-controleur
 - Contrôlé : https://e-controle-beta.herokuapp.com/demo
 - @Estelle utilise aussi celui-ci: https://e-controle-estelle.herokuapp.com/
