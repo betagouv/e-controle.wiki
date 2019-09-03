@@ -10,7 +10,8 @@
 * Poster un message sur Mattermost : 
   - [Actualités](https://mattermostjf.ccomptes.fr/communaute-dev/channels/town-square)
   - [e-contrôle](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
-  - Exemple de message : 
+  
+## Exemple de message pour la communauté: 
  
 > Collègues rapporteurs et vérificateurs, On a besoin de vous ! 
 
@@ -27,6 +28,27 @@
 > Nous contacter : e-controle-beta@ccomptes.fr
 
 > Faut-il des prérequis ? Oui, juste votre motivation !
+
+## Exemple email : 
+
+>Bonjour XXX,
+
+>J’espère que tu/vous vas/allez bien.
+
+>Le produit e.contrôle avance bien. La version bêta est actuellement testée auprès d’une centaine d’organisme interrogé dans le cadre des échanges de documents en phase d’instruction (questions-réponses).
+
+>Durant notre processus d’amélioration continue de ce produit, nous aimerions recueillir les réactions de contrôlés/contrôleurs. C’est pourquoi nous avons pensé à toi/vous pour une étude à venir sur l’usage d’e.contrôle.
+
+>L’étude consistera à la prise en main de ce nouvel outil dans le cadre d’un contrôle fictif. Elle aura une durée d’une heure.
+
+>Nous pouvons nous déplacer ou t’/vous accueillir à la Cour.
+
+>Accepterais-tu/accepteriez-vous d’y participer ?
+
+>A très bientôt,
+
+>L'équipe e.contrôle
+
 
 * Envoyer un email aux **seuls** magistrats et vérificateurs de la [liste des personnes déjà rencontrées
 ](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
