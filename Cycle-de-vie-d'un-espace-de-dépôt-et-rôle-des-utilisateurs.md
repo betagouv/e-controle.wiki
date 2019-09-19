@@ -39,7 +39,7 @@ Les fonctionnalités des "administreurs générals" seront à redéfinir.
 | Visualisation des fichiers déposés dans l'interface web  :warning:   | ✔ | ✔ | ✔ |
 | Visualisation des fichiers déposés dans le webdav :warning:        | ✔ | ✔ | ✖ |
 | Réception d'un email de notification lors de dépôt de pièce         | ✖ | ✔ | ✖ |
-| Déplacer une pièce déposée dans la corbeille :construction:     | ✖ | ✖ | ✔ |
+| Déplacer une pièce déposée dans la corbeille     | ✖ | ✖ | ✔ |
 | **Utilisateurs**|Admin Général|Contrôleurs|Organismes interrogés|
 | Ajouter un utilisateur :warning: | ✔ | ✔ | ✖ |
 | Nommer un utilisateur "Contrôleur"                  | ✔ | ✔ | ✖ |
