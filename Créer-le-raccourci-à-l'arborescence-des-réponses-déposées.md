@@ -16,7 +16,7 @@ Vous n'aurez à le faire qu'**une seule fois**.
 
 * ou suivez les instructions ci-dessous,
 
-* ou contactez-nous si vous avez besoin d'aide: e-controle-beta@ccomptes.fr.
+* ou contactez-nous si vous avez besoin d'aide: e-controle-beta@
 
 ### 1. Commencez dans l'explorateur de fichier
 ![Commencer dans l'explorateur de fichiers](https://user-images.githubusercontent.com/911434/60108928-bd9c2d00-9769-11e9-9fa8-068142707223.png) 
