@@ -75,7 +75,7 @@ Formaliser notre action auprès des financeurs
    - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
    - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit?usp=sharing)
-- Inviter quelqu'un à la Cour : [formulaire via l'intranet de la Cour](http://gus.ccomptes.fr/wfgen/)
+- Inviter quelqu'un à la Cour : [formulaire via l'intranet de la Cour]
 - inviter quelqu'un à Beta : envoyer un email à accueil-segur@segur.gouv.fr depuis [votre boite email beta.gouv.fr](https://mail.ovh.net/roundcube/?_task=mail&_mbox=INBOX) en indiquant : 
   - nom, prénom et fonction de la personne invitée 
   - salle de réunion (par défaut 5.115)
@@ -136,4 +136,4 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 ## Bizdev
 - Stratégie de commercialisation interne : [liste des utilisateurs rencontrés (entretiens, openlabs et démo)](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
 - Stratégie de commercialisation externe : [Trello Bizdev](https://trello.com/b/wAZiXdQ0/startup-cc-bizdev)
-- [Portefeuille des contrôles :](https://controleencours.ccomptes.fr/)
+- [Portefeuille des contrôles :](https://controleencours/)
