@@ -4,8 +4,6 @@ Ce** petit tuto illustré** va vous permettre d'**ajouter le raccourci vers l'ar
 e.contrôle vous permet de récolter les réponses à vos questionnaires de façon structurée. Toutes les réponses sont accessibles sur le site internet.
 e-contrôle vous propose, en plus, d'**accéder à l'arborescence des fichiers déposés** directement depuis un raccourci sur votre bureau d'ordinateur.
 
-### Illustration de l'arborescence automatisée
-<img width="700" alt="gain" src="https://user-images.githubusercontent.com/43180136/60184225-f4d11380-9827-11e9-8b50-39f4b8ec6dc7.PNG">
 
 Ces fichiers sont **automatiquement déposés, classés et renommés** lorsque l'organisme interrogé dépose ses réponses sur la plateforme e.contrôle.
 
@@ -44,4 +42,4 @@ Vous n'aurez à le faire qu'**une seule fois**.
 ### _Vous n'y êtes peut-être pas arrivé ?_
 
 Nous sommes désolés. Nous avons encore des progrès à faire pour améliorer cette fonctionnalité.
-Contactez-nous si vous êtes coincés ou si vous souhaitez nous suggérer une amélioration : e-controle-beta@ccomptes.fr.
+Contactez-nous si vous êtes coincés ou si vous souhaitez nous suggérer une amélioration : e-controle-beta@
