@@ -34,7 +34,7 @@ Nota bene : le MDP qui s'affiche sous Windows 10 peut paraître différent (long
 
 
 ## Alia DNS pour webdav
-image::https://user-images.githubusercontent.com/43180136/54923672-01815b00-4f0b-11e9-99cd-7df2d90d92dc.png[Alia]
+Demander à Christophe
 
 
 ## Si impossible de connecter une personne étant passée à Windows 10 :
