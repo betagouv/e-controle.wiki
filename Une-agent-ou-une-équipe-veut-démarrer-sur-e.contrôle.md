@@ -13,7 +13,7 @@ _Bonjour,_
 
 _e.contrôle vous permet de récolter plus facilement les réponses à vos questionnaires._
 
-_Pour démarrer, vous pouvez vous connecter à e.contrôle : https://e-controle-beta.ccomptes.fr/_
+_Pour démarrer, vous pouvez vous connecter à e.contrôle : https://e-controle-beta.xx.fr/_
 
 _Vous pourrez ainsi :_
 
@@ -25,7 +25,7 @@ _3.	Créer votre premier questionnaire_
 
 _4.	Ajouter les agents chargés de déposer les réponses_
 
-_Retrouvez sur [SESAM](https://lintranet-sesam.ccomptes.fr/collection/e-controle?q=node/1144), une [présentation générale pour démarrer](https://lintranet-sesam.ccomptes.fr/sites/default/files/ged/Ressources/Aide_aux_outils/Supports/E_controle/2019.07.19_Premiers_Pas_EC.pdf)._   
+_Retrouvez sur [SESAM], une [présentation générale pour démarrer]._   
 _Enfin, n’hésitez pas à revenir vers nous,_
 
 _Cdt,_
