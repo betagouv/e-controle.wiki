@@ -34,7 +34,7 @@
 | Fuite des données à la presse | Perte d'image -> perte de clients, risque juridique | *** |
 | Suite à une erreur humaine des administrateurs, les données sont supprimées dans l'admin | perte de données + interruption de service -> perte de clients| *** |
 | Captation de données sensibles par un Etat tiers | perte d'image -> perte de client, risque juridique | ** |
-| Un hacker "script kiddies" fait un déphasage du site | Perte d'image > perte de confiance | * |
+| Un hacker "script kiddies" fait un défaçage du site | Perte d'image > perte de confiance | * |
 | Un attributaire de marchés publics corrompt des données déposées par un organisme contrôlé | Fausses données, Perte d'image > perte de confiance | * |
 
 # Mesures existantes et besoin de sécurité
@@ -42,7 +42,7 @@
 |---------------|---------------|---------------|
 | Fuite/captation des données | - L'utilisateur n'a accès qu'aux données de ses contrôles <br/> - Lien unique de connexion par email <br/> - Accès aux serveurs de données uniquement sur le réseau interne de la Cour <br/> - Rappel aux contrôlés/contrôleurs du secret de l'instruction lors de la première connexion en validant les CGU <br/> - Déconnexion automatique pour les utilisateurs après une période d'inactivité de 24h sur l'application | - Vérifier qu'on trace toutes les actions <br/> - modalités de validation si CGU MAJ <br/> - Bloquer si un utilisateur ayant un rôle "contrôleur" n'a pas un email "@ccomptes.fr" et alerter les admin <br/> - Etre alerté si un utilisateur accède à l'application avec une IP différente de l'IP utilisée pour se connecter (nous utilisons un mode de connexion par magic link) <br/> |
 | Suppression des données | - Seul la DSI à accès aux serveurs de PROD <br/> - Sauvegarde journalière sur 30 jours en lecture seule <br/> - Accès aux serveurs de données uniquement sur le réseau interne de la Cour | - Redéfinir les droits des administrateurs de l'application afin de réduire le nombre de données accessibles |
-| Déphasage du site | - Connexion Https (SSL) <br/> - Alerte de sécurité envoyée par GitHub sur les dépendances de l'application | - Quid reverse proxy <br/> - Recenser les dépendances et évaluer leur risque |
+| Défaçage du site | - Connexion Https (SSL) <br/> - Alerte de sécurité envoyée par GitHub sur les dépendances de l'application | - Quid reverse proxy <br/> - Recenser les dépendances et évaluer leur risque |
 | Corruption des données | - Accès aux serveurs de données uniquement sur le réseau interne de la Cour <br/> - Surveillance automatique du code sur GitHub par l'ANSSI | - Comment est sécurisée la base de donnée ? (restriction IP; mécanisme de changement de MDP de l'ADMIN) |
 
 # Ressources 
