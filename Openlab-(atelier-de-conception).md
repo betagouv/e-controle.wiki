@@ -8,8 +8,6 @@
 
 # Où trouver les participants ?
 * Poster un message sur Mattermost : 
-  - [Actualités](https://mattermostjf.ccomptes.fr/communaute-dev/channels/town-square)
-  - [e-contrôle](https://mattermostjf.ccomptes.fr/communaute-dev/channels/startup-detat)
   
 ## Exemple de message pour la communauté: 
  
@@ -25,7 +23,7 @@
 
 > Avec qui ? moi et mes collègues développeurs !
 
-> Nous contacter : e-controle-beta@ccomptes.fr
+> Nous contacter : e-controle-beta@
 
 > Faut-il des prérequis ? Oui, juste votre motivation !
 
@@ -56,13 +54,13 @@
 
 # Où réaliser l'openlab en groupe ?
 
-* réserver une salle via le [portail de la cour spécifique "salle"](http://dsicommunication/salles/) **uniquement accessible via le réseau de la Cour**.
+* réserver une salle via le [portail de la cour spécifique "salle"] **uniquement accessible via le réseau de la Cour**.
 * Astuce :
   - préciser nombre de personnes entre 6 et 10
   - Indiquer qu'il faut un écran avec entrée HDMI
 
 # Comment faire si une personne vient de l'extérieur de la Cour ?
-* faire une demande de badge visiteur sur le [portail de la Cour spécifique "visiteurs"](http://gus.ccomptes.fr/wfgen/) **uniquement accessible via le réseau de la Cour**
+* faire une demande de badge visiteur sur le [portail de la Cour spécifique "visiteurs"] **uniquement accessible via le réseau de la Cour**
 
 
 # Comment animer l'openlab ?
