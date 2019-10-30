@@ -12,6 +12,7 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
      - au wifi de la Cour
      - accéder à l'environnement de développement pour la DEV, la PPROD et la PROD 
   - Te créer un compte ou partager les accès à ces différents environnements :
+    - Liste de diffusion : e-controle-beta@ccomptes.fr
     - Heroku - @sylvain ou @arthur
     - Admin Django - @sylvain ou @arthur
     - Debugmail - @sylvain ou @arthur
