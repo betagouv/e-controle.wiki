@@ -18,7 +18,6 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
     - Debugmail - @sylvain ou @arthur
     - Trello - @Lery
     - Drive GG - @Lery
-    - Mattermost Jf - @Lery
     - Github - @Beta
     - Logiciels de la Cour ??? - @christophe
     - Slack - @beta
