@@ -1,3 +1,8 @@
+## Sur Heroku
+1. Mise à jour du [tableau de fonctionnalités critiques](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) au regard des dernières modifications;
+2. [Check-list des features concernés](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) : fonctionnalités nouvelles ou améliorées - LERY
+3. On demande la mise en DEV
+
 ## En [DEV](https://e-controle-dev-beta.ccomptes.fr/)
 1. Note de MAJ de la version - Faire lien [V.0.x](https://github.com/betagouv/e-controle/blob/develop/docs/releases/0.6.md) - DEV
 2. Mise à jour du [tableau de fonctionnalités critiques](https://docs.google.com/spreadsheets/d/1YAj0BITC4nq3_IDijhncNniTphC55zr3uBrLyzeFE1A/edit#gid=0) au regard des dernières modifications;
