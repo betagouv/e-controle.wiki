@@ -16,7 +16,7 @@
 
 ## 4. En [PROD](https://e-controle-beta.ccomptes.fr/)
 1. Christophe nous indique la date et créneau sur [:speech_balloon: `#E-contrôle Prod`](https://mattermostjf.ccomptes.fr/communaute-dev/channels/e-controle-prod)
-2. Informer les utilisateurs par email
+2. Très rarement et en cas de modifs majeurs : Informer les utilisateurs par email
 
 Si fonctionnalités pour "contrôleurs" récupérer les emails dans l'admin "Profiles Utilisateurs" en filtrant par profile type. Inversement pour "contrôlés".
 
