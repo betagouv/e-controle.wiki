@@ -36,7 +36,7 @@ En cas d'absence, un membre de l'équipe prend la relève.
 - Il y a trois causes possibles :
   * L'équipe de contrôle a mal orthographié l'email de cet personne;
   * Cet agent essaie de se connecter alors que l'équipe ne l'a pas autorisé
-  * Cet agent essaie de se connecter avec un autre email professionnel. Parfois, ils en ont deux et je ne sais pas pourquoi (exemple : lery.jicquel@Ch8ssieu.fr et dg@ch8ssieu.fr).
+  * Cet agent essaie de se connecter avec un autre email professionnel. Parfois, ils en ont deux et je ne sais pas pourquoi (exemple : louise.jura@Ch8ssieu.fr et dga@ch8ssieu.fr).
 - Piste pour résoudre ce problème : 
   * Comparer l'email dans l'admin à celui de le personne qui demande de l'aide. Si il y un écart orthographique, il suffit d'informer l'équipe de contrôle afin qu'elle corrige elle-même. Nous ne sommes pas habilités à le faire.
   * S'il n'y a aucun email ou nom de personne comparable dans l'admin, il convient d'informer l'équipe de contrôle de la demande de cet utilisateur. L'équipe est la seule à pouvoir ajouter ou nom cette personne.
@@ -60,6 +60,31 @@ En cas d'absence, un membre de l'équipe prend la relève.
 De notre côté, nous pourrons constater dans l'admin qu'un token a bien été généré mais qu'il n'a pas été cliqué.
 - Piste de solution : 
   * Demander à l'utilisateur de copier-coller le lien contenu dans l'email et de le coller dans Mozilla ou Chrome. C'est déjà indiqué par défaut dans l'email. En outre, nous avons un support de 5 slides si nécessaire.
+
+## En tant que contrôleur : 
+### "En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"
+- Cause possible : 
+  * Le membre de l'équipe de contrôle a mal orthographié l'email de son collègue.
+- Piste de solution : 
+  * Vérifier dans l'admin s'il n'y a pas deux emails comparables pour cet utilisateur. Si c'est bien le cas, il convient d'informer l'équipe de contrôle afin qu'elle corrige l'erreur. Seule l'équipe est habilitée à le faire.
+
+### "En tant que contrôleur, j'ai publié un questionnaire par erreur"
+- Cause possible : 
+  * Le contrôleur a publié par erreur. L'organisme interrogé n'est pas informé du questionnaire publié et aucun document n'a été publié.
+- Piste de solution : 
+  * Allez dans l'admin et cocher "brouillon".
+
+### "En tant que contrôleur, je souhaite supprimer un espace de dépôt"
+- Cause possible : 
+  * Le contrôleur avait créé un espace test.
+- Piste de solution : 
+  * En attendant le développement de la fonctionnalité, tu peux aller sur le compte de toutes les personnes affectées à cet espace de dépôt et leur retirer l'accès qu'à cet espace. Il te faudra impérativement un email de la part de l'utilisateur précisant le nom exacte de l'espace de dépôt concerné.
+
+### "En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"
+- Cause possible : 
+  * Une enquête avec le même questionnaire pour plusieurs organismes.
+- Piste de solution : 
+  * Voir [ici](https://github.com/betagouv/e-controle/wiki/Assistance-pour-les-demandes-%22hotline%22-li%C3%A9es-aux-questionnaires#4-dupliquer-un-questionnaire-dans-dautres-espaces-de-d%C3%A9p%C3%B4ts)
 
 
 ## Comment on ajoute un membre à la liste de diffusion ?
