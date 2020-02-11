@@ -1,5 +1,5 @@
 # Sommaire
-Comment on gère le support ?
+- [Comment on gère le support ?](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#comment-on-g%C3%A8re-)
 - Cas les plus fréquents pour les contrôlés : 
   * "En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"
   * "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer"
@@ -31,12 +31,41 @@ En cas d'absence, un membre de l'équipe prend la relève.
 2. On ajoute une image/capture d'écran si possible 
 3. On l'affecte à un membre de l'équipe pour trouver la source du problème
 
-## Comment on ajoute un membre à la liste de diffusion ?
+## En tant que contrôlé : 
+### "En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"
+- Il y a trois causes possibles :
+  * L'équipe de contrôle a mal orthographié l'email de cet personne;
+  * Cet agent essaie de se connecter alors que l'équipe ne l'a pas autorisé
+  * Cet agent essaie de se connecter avec un autre email professionnel. Parfois, ils en ont deux et je ne sais pas pourquoi (exemple : lery.jicquel@Ch8ssieu.fr et dg@ch8ssieu.fr).
+- Piste pour résoudre ce problème : 
+  * Comparer l'email dans l'admin à celui de le personne qui demande de l'aide. Si il y un écart orthographique, il suffit d'informer l'équipe de contrôle afin qu'elle corrige elle-même. Nous ne sommes pas habilités à le faire.
+  * S'il n'y a aucun email ou nom de personne comparable dans l'admin, il convient d'informer l'équipe de contrôle de la demande de cet utilisateur. L'équipe est la seule à pouvoir ajouter ou nom cette personne.
+  * S'il y a bien le nom et le prénom de cette personne mais que l'email est différent, il convient d'inviter cette personne à se connecter avec l'email indiquer dans l'admin.
 
+### "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer. C'est sans fin."
+- Cause possible : 
+  * Le SI de cette administration clique par défaut dans tous les liens des emails reçus avant qu'ils ne soient visibles pour la personne. Le lien (token) de connexion unique est alors périmée.
+- Piste de solution : 
+  * A venir…
+
+### "En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"
+- Cause possible : 
+  * le firewall ne laisse pas passer le flux HTTPS de la page ou de certaines pages de « e-controle-beta.ccomptes.fr », mais pas le flux de la page « webanalytics.ccomptes.fr », utilisé par votre site, empêchant ainsi l’affichage.
+- Piste de solution : 
+  * Demander à leur DSI d'ajouter « *.ccomptes.fr » à leur whitelist afin de palier aux problèmes.
+
+### "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"
+- Cause possible : 
+  * C'est surtout le cas pour les postes de la DGFIP/DDFIP. Ils ont conservé IE8 mais uniquement pour accéder à leur intranet. La boite email de ces agents ouvrent par défaut tous les liens contenus dans les email reçus vers IE8. Conséquence, si le lien renvoie vers le web et non vers l'intranet, une page blanche s'affiche.
+De notre côté, nous pourrons constater dans l'admin qu'un token a bien été généré mais qu'il n'a pas été cliqué.
+- Piste de solution : 
+  * Demander à l'utilisateur de copier-coller le lien contenu dans l'email et de le coller dans Mozilla ou Chrome. C'est déjà indiqué par défaut dans l'email. En outre, nous avons un support de 5 slides si nécessaire.
+
+
+## Comment on ajoute un membre à la liste de diffusion ?
 Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-secretariat`](https://startups-detat.slack.com/messages/incubateur-secretariat):
   - /emails join "e-controle@beta.gouv.fr" "email de la personne à ajouter"
   - Exemple : /emails join e-controle@beta.gouv.fr lery.jicquel@beta.gouv.fr
-
 La création est automatique.
 
 ## Si Problème SSL avec adobe : https://helpx.adobe.com/fr/acrobat/using/allow-or-block-links-internet.html
