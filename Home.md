@@ -22,6 +22,7 @@ Il s'agit d'un recueil de la documentation et des processus, en perpétuelle év
     - Logiciels de la Cour ??? - @christophe
     - Slack - @beta
     - Tchap - @Lery
+    - Keeweb - @sylvain
 - Page de [Bienvenue](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue) pour créer tes accès aux services de l'incubateur !
 - Tu trouveras également plein d'info sur le [wiki de l'incubateur](https://github.com/betagouv/beta.gouv.fr/wiki)
 
@@ -52,10 +53,11 @@ Formaliser notre action auprès des financeurs
    - [La rétrospective](https://trello.com/b/Gj8hccEz/retrospective-cc) en fin de sprint (mardi le plus souvent)
    - [La réunion de lancement](https://trello.com/c/hm3SDdAG/259-comment-se-d%C3%A9roule-un-lancement-de-sprint) du sprint (mercredi le plus souvent)
 - Suivi des tâches sur [Trello](https://beta.gouv.fr/alpha/mooc/). si tu n'as pas encore les droits demandes-les à un membre de l'équipe.
-- Nous utilisons ZOOM pour les visios
+- Nous utilisons [ZOOM](https://github.com/betagouv/e-controle/wiki) pour les visios et ça fonctionne aussi sur les PC de la Cour
 
 ## Comment communiquer sur le produit ?
-- [Fiche produit](https://beta.gouv.fr/startups/e-controle.html)
+- [Fiche produit pour le public extérieur aux JF](https://beta.gouv.fr/startups/e-controle.html)
+- [Fiche produit pour le public des JF](https://lintranet-sesam.ccomptes.fr/node/1144)
 - [Premiers pas avec EC](https://docs.google.com/presentation/d/1E1AeHVZI2KaKiyRW7uhE6TGVuRhXdl-jtCaDfQhUMr8/edit?usp=sharing) :
   * A quoi, à qui, ça sert?
   * Les gains pour les utilisateurs
@@ -71,9 +73,7 @@ Formaliser notre action auprès des financeurs
 - [Supports de présentation](https://drive.google.com/drive/folders/10FwNbJ-kBI6nihhHVtfUognDyjBrANrS?usp=sharing)
 - [Suivi du budget](https://docs.google.com/spreadsheets/d/1HfawFhQ6HF8xRf29A3KU4zEVq9NaFQy4x4rDBlgCL90/edit#gid=405940364)
 - [Agenda des congés](https://calendar.google.com/calendar/r/month)
-- Documents officiels :
-   - [Convention initiale](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
-   - [Avenant n°1](https://drive.google.com/drive/folders/1_JYL_uMzxOzmyv5aFNoyh1173LePtcEU?usp=sharing)
+- [Documents officiels : conventions, avenants…](https://drive.google.com/drive/folders/1D1LA9rvX3NLkzemuPBMVCPzURItKe6G3) :
 - [Fiche de recrutement de dev](https://docs.google.com/document/d/1oF9lZK6k-fNLbog7ZpZeu_DfPY7_7LUz1u-iWUFhJnA/edit?usp=sharing)
 - Inviter quelqu'un à la Cour : [formulaire via l'intranet de la Cour]
 - inviter quelqu'un à Beta : envoyer un email à accueil-segur@segur.gouv.fr depuis [votre boite email beta.gouv.fr](https://mail.ovh.net/roundcube/?_task=mail&_mbox=INBOX) en indiquant : 
@@ -83,10 +83,7 @@ Formaliser notre action auprès des financeurs
 
 ## Comment on développe ?
 - [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
-- [Comment créer un contrôle ? un questionnaire ? un accès à un utilisateur ?](https://github.com/betagouv/e-controle/wiki/Cr%C3%A9er-un-questionnaire)
 - [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
-- [OBSOLETE-Comment paramétrer SAMBA pour que les utilisateurs puissent voir les pièces déposées dans leur explorateur ?](https://github.com/betagouv/e-controle/wiki/Donner-acc%C3%A8s-SAMBA-aux-contr%C3%B4leurs)
-- [Comment connecter via webdav](https://github.com/betagouv/e-controle/wiki/Connecter-via-webdav)
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 - Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
@@ -134,6 +131,4 @@ Il faut demander à un dev pour être ajouté à debugmail - dans le projet e-co
 - A suivre et saisir [ici](https://docs.google.com/spreadsheets/d/1dN8gf_lnbRMrxYS8J1BGso32NKTAe5NwWMykS0Sv64Y/)
 
 ## Bizdev
-- Stratégie de commercialisation interne : [liste des utilisateurs rencontrés (entretiens, openlabs et démo)](https://docs.google.com/spreadsheets/d/16ASLuTyofd2YPqjnL3An9Msm939aUFwIcpO4ZffPqkk/edit?usp=sharing)
-- Stratégie de commercialisation externe : [Trello Bizdev](https://trello.com/b/wAZiXdQ0/startup-cc-bizdev)
-- [Portefeuille des contrôles :](https://controleencours/)
+- Stratégie de commercialisation externe : [Trello Bizdev](https://trello.com/b/wAZiXdQ0/startup-cc-bizdev
