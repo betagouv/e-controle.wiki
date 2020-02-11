@@ -6,10 +6,10 @@
   * ["En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-il-y-a-certaine-page-decontr%C3%B4le-qui-ne-saffiche-pas)
   * ["En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-quand-je-clique-sur-le-bouton-de-connexion-de-lemail-mon-navigateur-ouvre-une-page-blanche)
 - Cas les plus fréquents pour les contrôleurs :  
-  * "En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"
-  * "En tant que contrôleur, j'ai publié un questionnaire par erreur"
-  * "En tant que contrôleur, je souhaite supprimer un espace de dépôt"
-  * "En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"
+  * ["En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-ne-vois-pas-lespace-de-d%C3%A9p%C3%B4t-que-mes-coll%C3%A8gues-ont-cr%C3%A9%C3%A9)
+  * ["En tant que contrôleur, j'ai publié un questionnaire par erreur"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-jai-publi%C3%A9-un-questionnaire-par-erreur)
+  * ["En tant que contrôleur, je souhaite supprimer un espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-supprimer-un-espace-de-d%C3%A9p%C3%B4t)
+  * ["En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-dupliquer-un-questionnaire-dans-un-autre-espace-de-d%C3%A9p%C3%B4t)
 
 ## Comment on gère ?
 ### Comment les utilisateurs peuvent nous contacter pour une assistance ?
