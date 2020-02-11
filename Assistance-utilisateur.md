@@ -1,15 +1,15 @@
 # Sommaire
-- Comment on gère le support ?
+Comment on gère le support ?
 - Cas les plus fréquents pour les contrôlés : 
-* "En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"
-* "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer"
-* "En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"
-* "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"
+  * "En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"
+  * "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer"
+  * "En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"
+  * "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"
 - Cas les plus fréquents pour les contrôleurs :  
-* "En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"
-* "En tant que contrôleur, j'ai publié un questionnaire par erreur"
-* "En tant que contrôleur, je souhaite supprimer un espace de dépôt"
-* "En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"
+  * "En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"
+  * "En tant que contrôleur, j'ai publié un questionnaire par erreur"
+  * "En tant que contrôleur, je souhaite supprimer un espace de dépôt"
+  * "En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"
 
 ## Comment on gère ?
 ### Comment les utilisateurs peuvent nous contacter pour une assistance ?
