@@ -1,10 +1,10 @@
 # Sommaire
 - [Comment on gère le support ?](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#comment-on-g%C3%A8re-)
 - Cas les plus fréquents pour les contrôlés : 
-  * "En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"
-  * "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer"
-  * "En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"
-  * "En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"
+  * ["En tant que contrôlé, on m'indique que mon email n'existe pas quand j'essaie de me connecter"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-on-mindique-que-mon-email-nexiste-pas-quand-jessaie-de-me-connecter)
+  * ["En tant que contrôlé, quand je clique sur le bouton de connexion de l'email reçu, on me dit que ce lien ne fonctionne plus et qu'il faut recommencer"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-quand-je-clique-sur-le-bouton-de-connexion-de-lemail-re%C3%A7u-on-me-dit-que-ce-lien-ne-fonctionne-plus-et-quil-faut-recommencer-cest-sans-fin)
+  * ["En tant que contrôlé, il y a certaine page d'e.contrôle qui ne s'affiche pas"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-il-y-a-certaine-page-decontr%C3%B4le-qui-ne-saffiche-pas)
+  * ["En tant que contrôlé, quand je clique sur le bouton de connexion de l'email, mon navigateur ouvre une page blanche"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4l%C3%A9-quand-je-clique-sur-le-bouton-de-connexion-de-lemail-mon-navigateur-ouvre-une-page-blanche)
 - Cas les plus fréquents pour les contrôleurs :  
   * "En tant que contrôleur, je ne vois pas l'espace de dépôt que mes collègues ont créé"
   * "En tant que contrôleur, j'ai publié un questionnaire par erreur"
