@@ -10,7 +10,7 @@
   * ["j'ai publié un questionnaire par erreur"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-jai-publi%C3%A9-un-questionnaire-par-erreur)
   * ["je souhaite supprimer un espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-supprimer-un-espace-de-d%C3%A9p%C3%B4t)
   * ["je souhaite dupliquer un questionnaire dans un autre espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-dupliquer-un-questionnaire-dans-un-autre-espace-de-d%C3%A9p%C3%B4t)
-  *["Je ne peux ouvrir de document pdf depuis le webdav-explorateur de fichiers Windows"]
+  *["Je ne peux pas ouvrir de document pdf depuis le webdav-explorateur de fichiers Windows"](https://github.com/betagouv/e-controle/wiki/👨%E2%80%8D🔧👩%E2%80%8D🔧-Guide-de-dépannage#en-tant-que-contr%C3%B4leur-je-ne-peux-pas-ouvrir-de-document-pdf-depuis-le-webdav-explorateur-de-fichiers-windows)
 
 ## Comment on gère ?
 ### Comment les utilisateurs peuvent nous contacter pour une assistance ?
