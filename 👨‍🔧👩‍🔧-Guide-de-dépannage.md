@@ -10,6 +10,7 @@
   * ["j'ai publié un questionnaire par erreur"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-jai-publi%C3%A9-un-questionnaire-par-erreur)
   * ["je souhaite supprimer un espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-supprimer-un-espace-de-d%C3%A9p%C3%B4t)
   * ["je souhaite dupliquer un questionnaire dans un autre espace de dépôt"](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur#en-tant-que-contr%C3%B4leur-je-souhaite-dupliquer-un-questionnaire-dans-un-autre-espace-de-d%C3%A9p%C3%B4t)
+  *["Je ne peux ouvrir de document pdf depuis le webdav-explorateur de fichiers Windows"]
 
 ## Comment on gère ?
 ### Comment les utilisateurs peuvent nous contacter pour une assistance ?
@@ -86,6 +87,14 @@ De notre côté, nous pourrons constater dans l'admin qu'un token a bien été g
 - Piste de solution : 
   * Voir [ici](https://github.com/betagouv/e-controle/wiki/Assistance-pour-les-demandes-%22hotline%22-li%C3%A9es-aux-questionnaires#4-dupliquer-un-questionnaire-dans-dautres-espaces-de-d%C3%A9p%C3%B4ts)
 
+###  *"En tant que contrôleur, je ne peux pas ouvrir de document pdf depuis le webdav-explorateur de fichiers Windows"
+-  Cause possible :
+   * Lorsqu’un contrôleur ouvre pour la 1er fois un PDF depuis le webdav, un pop-up s’affiche dans adobe lui demandant de valider l’ouverture des doc depuis webdav ;
+   * Si l’utilisateur clique sur oui, ça marchera toujours sans lui redemander.
+   * Si il clique sur non, ça n’ouvrira jamais les PDF depuis le webdav et il verra toujours le pop-up reçu par cette dame.
+- Piste de solution : 
+   * Le problème a été résolu en suivant ce tuto : https://helpx.adobe.com/fr/acrobat/using/allow-or-block-links-internet.html 
+   * Ajouter le nom de domaine du webdav + e.controle + SSL dans les sites web autorisés ou cliquer sur "Autoriser les fichiers PDF…"
 
 ## Comment on ajoute un membre à la liste de diffusion ?
 Pour ajouter un membre à cette liste de diffusion, il suffit d'indiquer dans [:speech_balloon:`#incubateur-secretariat`](https://startups-detat.slack.com/messages/incubateur-secretariat):
