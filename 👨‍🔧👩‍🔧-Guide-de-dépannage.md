@@ -80,6 +80,8 @@ De notre côté, nous pourrons constater dans l'admin qu'un token a bien été g
   * Le contrôleur avait créé un espace test.
 - Piste de solution : 
   * En attendant le développement de la fonctionnalité, tu peux aller sur le compte de toutes les personnes affectées à cet espace de dépôt et leur retirer l'accès qu'à cet espace. Il te faudra impérativement un email de la part de l'utilisateur précisant le nom exacte de l'espace de dépôt concerné.
+On peut avoir la liste des utilisateurs d'un espace avec ce lien : `<url de l'admin>/user_profiles/userprofile/?controls__id__exact=<ID de l'espace>`. 
+Pour trouver l'ID de l'espace, il faut aller sur la page de l'espace dans l'admin, et regarder dans l'URL. Par exemple : `<url de l'admin>/control/control/123/change/` : l'ID est 123.
 
 ### "En tant que contrôleur, je souhaite dupliquer un questionnaire dans un autre espace de dépôt"
 - Cause possible : 
