@@ -45,6 +45,11 @@
 | Défaçage du site | - Connexion Https (SSL) <br/> - Alerte de sécurité envoyée par GitHub sur les dépendances de l'application <br/> - Mise en œuvre de mesures de sécurité pour le header du site internet <br/> | - Quid reverse proxy <br/> - Évaluer les risques des dépendances (inventaire: [front](https://github.com/betagouv/e-controle/blob/develop/package-lock.json) et [back](https://github.com/betagouv/e-controle/blob/develop/requirements.txt)) |
 | Corruption des données | - Accès aux serveurs de données uniquement sur le réseau interne de la Cour <br/> - Surveillance automatique du code sur GitHub par l'ANSSI | - Comment est sécurisée la base de donnée ? (restriction IP; mécanisme de changement de MDP de l'ADMIN) |
 
+## Sécurité et tests de charge
+
+- [Rapport de tests de charge - acces restreint équipe e.contrôle](https://docs.google.com/presentation/d/1aP28-1rfeRza2NE96PGhGDDCEh3nbtZVJeVe6ljxBMQ/)
+
+
 # Ressources 
 - [Guide de l'ANSSI "Agilité & Sécurité numérique"](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf)
 Exemples de documents à arriver après l'atelier sécurité :
