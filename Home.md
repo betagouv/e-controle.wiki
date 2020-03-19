@@ -93,7 +93,7 @@ Formaliser notre action auprès des financeurs
 
 ## Sécurité et tests de charge
 
-- [Rapport de test de charge](https://docs.google.com/presentation/d/1aP28-1rfeRza2NE96PGhGDDCEh3nbtZVJeVe6ljxBMQ/)
+- [Rapport de tests de charge](https://docs.google.com/presentation/d/1aP28-1rfeRza2NE96PGhGDDCEh3nbtZVJeVe6ljxBMQ/)
 
 
 ## À propos de Git
