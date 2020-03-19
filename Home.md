@@ -90,6 +90,12 @@ Formaliser notre action auprès des financeurs
 - Le Trello ["cycle de vie des fonctionnalités"](https://trello.com/b/4rm6t9ed/cycle-de-vie-des-fonctionnalit%C3%A9s) 
 - Le [schéma d'architecture](https://github.com/betagouv/e-controle/wiki/Architecture)
 
+
+## Sécurité et tests de charge
+
+- [Rapport de test de charge](https://docs.google.com/presentation/d/1aP28-1rfeRza2NE96PGhGDDCEh3nbtZVJeVe6ljxBMQ/)
+
+
 ## À propos de Git
 - On utilise Git Flow, pour en savoir plus:
     - https://nvie.com/posts/a-successful-git-branching-model/
