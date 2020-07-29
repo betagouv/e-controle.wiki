@@ -82,19 +82,27 @@ Formaliser notre action auprès des financeurs
   - horaires où la personne sera présente à beta
 
 ## Comment on développe ?
-- [Le développement](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
-- [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
 - [La mise en production](https://github.com/betagouv/e-controle/wiki/Circuit-de-mise-en-production)
 - [Assistance utilisateur](https://github.com/betagouv/e-controle/wiki/Assistance-utilisateur)
 - Le Trello des point Dev: https://trello.com/b/SXyFIXtc/point-dev-cc
 - Le Trello ["cycle de vie des fonctionnalités"](https://trello.com/b/4rm6t9ed/cycle-de-vie-des-fonctionnalit%C3%A9s) 
+- [Comment paramétrer l'heure d'envoi automatique des emails dès qu'un doc est déposé ?](https://github.com/betagouv/e-controle/wiki/Param%C3%A9trer-l'heure-d'envoi-automatique-des-emails-de-notification)
+
+## Des détails technique
+- Des détails sur [l'environnement de dev](https://github.com/betagouv/e-controle/blob/develop/docs/dev/dev_environment.md)
+- Des détails sur [le processus de développement](https://docs.google.com/document/d/1rQR1AhHlptRM4J6XRk4jvpigWCR2g8G5KcnoTtkCCBs/)
+- Des détails sur [le processus de revue de code](https://docs.google.com/document/d/1N3ulNnQYNUhoizEeBYqnp2ndeRYn8_QKjxQS5pQmVmQ/)
+- Des détail sur [l'architecture du code](https://github.com/betagouv/e-controle/blob/develop/docs/dev/devdoc.md)
 - Le [schéma d'architecture](https://github.com/betagouv/e-controle/wiki/Architecture)
+- Une version du [schéma de la base de données](https://github.com/betagouv/e-controle/blob/develop/docs/dev/e-controle-database.png) qui n'est pas forcément à jour
+- Une [doc de l'API](https://github.com/betagouv/e-controle/blob/develop/docs/dev/e-controle_API_30-06-2020.pdf) qui n'est pas forcément à jour
 
 ## À propos de Git
 - On utilise Git Flow, pour en savoir plus:
     - https://nvie.com/posts/a-successful-git-branching-model/
     - https://danielkummer.github.io/git-flow-cheatsheet/
     - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+- [Nos notes sur GIT](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
 - Quand une branche est prête, on fait les revues de code dans une PR. Celui qui fait la PR est responsable de la faire tester et la merger sur `develop`.
 
 ## À propos de Python / Django
