@@ -102,7 +102,7 @@ Formaliser notre action auprès des financeurs
     - https://nvie.com/posts/a-successful-git-branching-model/
     - https://danielkummer.github.io/git-flow-cheatsheet/
     - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-- [Nos notes sur GIT](https://github.com/betagouv/e-controle/wiki/D%C3%A9veloppement)
+- [Nos notes sur GIT](https://github.com/betagouv/e-controle/wiki/Git)
 - Quand une branche est prête, on fait les revues de code dans une PR. Celui qui fait la PR est responsable de la faire tester et la merger sur `develop`.
 
 ## À propos de Python / Django
